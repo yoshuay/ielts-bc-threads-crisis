@@ -107,6 +107,7 @@
     }
     .btn:hover:not(:disabled) { background: var(--surface-alt); }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn[hidden] { display: none; }
     .btn-sm { padding: 4px 8px; font-size: 0.76rem; border-radius: 6px; }
     .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
     html[data-theme="dark"] .btn-primary { color: #081226; }
@@ -448,6 +449,277 @@
       min-height: 36px;
     }
 
+    /* Risk Matrix Module */
+    .rm-scope {
+      --rm-low-bg: #e7f6ec;
+      --rm-low-bd: #8bd3a4;
+      --rm-low-fg: #14532d;
+      --rm-med-bg: #fef7db;
+      --rm-med-bd: #eac54f;
+      --rm-med-fg: #714b00;
+      --rm-high-bg: #ffeedc;
+      --rm-high-bd: #f4a261;
+      --rm-high-fg: #8c3800;
+      --rm-crit-bg: #fde6e6;
+      --rm-crit-bd: #eb8c88;
+      --rm-crit-fg: #991b1b;
+    }
+    html[data-theme="dark"] .rm-scope {
+      --rm-low-bg: #123322;
+      --rm-low-bd: #246141;
+      --rm-low-fg: #86efac;
+      --rm-med-bg: #362c11;
+      --rm-med-bd: #7c621d;
+      --rm-med-fg: #fde047;
+      --rm-high-bg: #3e2210;
+      --rm-high-bd: #8a491b;
+      --rm-high-fg: #fdba74;
+      --rm-crit-bg: #401419;
+      --rm-crit-bd: #932c35;
+      --rm-crit-fg: #fca5a5;
+    }
+    .rm-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .rm-placeholder-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--high-bg);
+      color: var(--high);
+      border: 1px solid color-mix(in srgb, var(--high) 35%, transparent);
+    }
+    .rm-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px;
+    }
+    .rm-main-grid {
+      display: grid;
+      grid-template-columns: minmax(460px, 1.3fr) minmax(300px, 0.85fr);
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .rm-main-grid { grid-template-columns: 1fr; }
+    }
+    .rm-matrix-wrap { width: 100%; overflow-x: auto; padding-bottom: 4px; }
+    .rm-matrix {
+      display: grid;
+      grid-template-columns: 82px repeat(5, minmax(74px, 1fr));
+      gap: 6px;
+      min-width: 470px;
+    }
+    .rm-axis-y {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 6px 8px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-align: right;
+      line-height: 1.25;
+    }
+    .rm-axis-x {
+      padding: 6px 4px 2px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.25;
+    }
+    .rm-axis-corner {
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 4px 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .rm-cell {
+      min-height: 78px;
+      border-radius: 9px;
+      padding: 6px;
+      border: 1px solid transparent;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5px;
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+    .rm-cell:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
+    .rm-cell.is-selected { outline: 3px solid var(--accent); outline-offset: -1px; }
+    .rm-tier-Low { background: var(--rm-low-bg); border-color: var(--rm-low-bd); color: var(--rm-low-fg); }
+    .rm-tier-Medium { background: var(--rm-med-bg); border-color: var(--rm-med-bd); color: var(--rm-med-fg); }
+    .rm-tier-High { background: var(--rm-high-bg); border-color: var(--rm-high-bd); color: var(--rm-high-fg); }
+    .rm-tier-Critical { background: var(--rm-crit-bg); border-color: var(--rm-crit-bd); color: var(--rm-crit-fg); }
+    .rm-cell-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+    .rm-cell-btn {
+      background: transparent;
+      border: none;
+      padding: 0 2px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: inherit;
+      opacity: 0.85;
+      margin-left: auto;
+    }
+    .rm-cell-btn:hover { opacity: 1; text-decoration: underline; }
+    .rm-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      align-items: flex-start;
+    }
+    .rm-pill {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      line-height: 1.25;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+    .rm-pill:hover { border-color: var(--accent); color: var(--accent); }
+    .rm-pill.is-selected {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .rm-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+    }
+    .rm-legend-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+    .rm-cfg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 10px;
+    }
+    .rm-field {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .rm-field label {
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .rm-field input, .rm-field select {
+      width: 100%;
+      padding: 6px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.84rem;
+    }
+    .rm-err {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--critical);
+      min-height: 1.2em;
+    }
+    .rm-inline-select {
+      padding: 4px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.8rem;
+    }
+    .rm-inline-input {
+      width: 100%;
+      min-width: 110px;
+      padding: 5px 7px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.81rem;
+    }
+    .rm-inline-area {
+      width: 100%;
+      min-width: 210px;
+      min-height: 46px;
+      padding: 5px 7px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.81rem;
+      resize: vertical;
+    }
+    .rm-row-highlight { background: var(--accent-soft) !important; }
+    .rm-status-Open { background: var(--critical-bg); color: var(--critical); }
+    .rm-status-In\ Progress { background: var(--high-bg); color: var(--high); }
+    .rm-status-Mitigated { background: var(--low-bg); color: var(--low); }
+    .rm-action-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+      margin-top: 4px;
+      margin-right: 4px;
+    }
+    .rm-action-link:hover { filter: brightness(0.95); text-decoration: underline; }
+    .rm-add-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
     footer { margin-top: 30px; font-size: 0.8rem; color: var(--muted); text-align: center; }
   </style>
 </head>
@@ -479,6 +751,7 @@
       <button type="button" role="tab" id="tab-themes" aria-selected="false"></button>
       <button type="button" role="tab" id="tab-rca" aria-selected="false"></button>
       <button type="button" role="tab" id="tab-board" aria-selected="false"></button>
+      <button type="button" role="tab" id="tab-risk" aria-selected="false"></button>
     </div>
 
     <p id="live-status" role="status" class="visually-hidden"></p>
@@ -637,6 +910,182 @@
         </div>
       </div>
     </section>
+
+    <!-- PANEL 6: INTERACTIVE RISK MATRIX -->
+    <section role="tabpanel" id="panel-risk" aria-labelledby="tab-risk" hidden>
+      <div class="panel-body rm-scope">
+        <div class="rm-banner">
+          <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span class="rm-placeholder-badge" id="rm-placeholder-badge"></span>
+            <span class="subtitle" id="rm-placeholder-note"></span>
+          </div>
+          <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div class="pill-group" role="group" aria-label="Risk View Mode">
+              <button type="button" class="pill-btn rm-view-btn" id="rm-mode-inherent" data-rmmode="inherent" aria-pressed="true"></button>
+              <button type="button" class="pill-btn rm-view-btn" id="rm-mode-residual" data-rmmode="residual" aria-pressed="false"></button>
+            </div>
+            <button type="button" class="btn btn-sm" id="rm-reset-btn"></button>
+          </div>
+        </div>
+
+        <section class="rm-kpi-grid" id="rm-kpi-grid" aria-label="Risk Matrix Summary KPIs"></section>
+
+        <div class="rm-main-grid">
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+              <div>
+                <h2 id="rm-heatmap-title" style="margin:0 0 4px;"></h2>
+                <p class="card-sub" id="rm-heatmap-sub" style="margin:0;"></p>
+              </div>
+              <button type="button" class="btn btn-sm" id="rm-clear-sel" hidden></button>
+            </div>
+            <div class="rm-matrix-wrap">
+              <div class="rm-matrix" id="rm-matrix"></div>
+            </div>
+            <div class="rm-legend" id="rm-legend"></div>
+          </article>
+
+          <div style="display:grid; gap:18px;">
+            <article class="card">
+              <h2 id="rm-cfg-title" style="margin:0 0 4px;"></h2>
+              <p class="card-sub" id="rm-cfg-sub" style="margin:0 0 12px;"></p>
+              <form id="rm-config-form" aria-labelledby="rm-cfg-title">
+                <fieldset style="border:1px solid var(--border); border-radius:10px; padding:10px 12px; margin:0;">
+                  <legend id="rm-cfg-legend" style="font-size:0.78rem; font-weight:700; color:var(--muted); padding:0 6px;"></legend>
+                  <div class="rm-cfg-grid">
+                    <div class="rm-field">
+                      <label for="rm-thr-low" id="rm-lbl-thr-low"></label>
+                      <input type="number" id="rm-thr-low" min="1" max="100" step="1">
+                    </div>
+                    <div class="rm-field">
+                      <label for="rm-thr-med" id="rm-lbl-thr-med"></label>
+                      <input type="number" id="rm-thr-med" min="2" max="100" step="1">
+                    </div>
+                    <div class="rm-field">
+                      <label for="rm-thr-high" id="rm-lbl-thr-high"></label>
+                      <input type="number" id="rm-thr-high" min="3" max="100" step="1">
+                    </div>
+                    <div class="rm-field">
+                      <label for="rm-w-l" id="rm-lbl-w-l"></label>
+                      <input type="number" id="rm-w-l" min="0.5" max="3" step="0.1">
+                    </div>
+                    <div class="rm-field">
+                      <label for="rm-w-i" id="rm-lbl-w-i"></label>
+                      <input type="number" id="rm-w-i" min="0.5" max="3" step="0.1">
+                    </div>
+                  </div>
+                </fieldset>
+                <div class="rm-err" id="rm-cfg-err" role="status" aria-live="polite"></div>
+                <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:4px;">
+                  <span class="subtitle" id="rm-cfg-crit-preview"></span>
+                  <button type="button" class="btn btn-sm" id="rm-cfg-reset"></button>
+                </div>
+              </form>
+            </article>
+
+            <article class="card" id="rm-focus-card">
+              <h2 id="rm-focus-title" style="margin:0 0 6px;"></h2>
+              <div id="rm-focus-body" class="subtitle"></div>
+            </article>
+          </div>
+        </div>
+
+        <article class="card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; margin-bottom:12px;">
+            <div>
+              <h2 id="rm-reg-title" style="margin:0 0 4px;"></h2>
+              <p class="card-sub" id="rm-reg-sub" style="margin:0;"></p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button type="button" class="btn btn-primary btn-sm" id="rm-toggle-add" aria-expanded="false" aria-controls="rm-add-panel"></button>
+              <button type="button" class="btn btn-sm" id="rm-export-csv"></button>
+              <button type="button" class="btn btn-sm" id="rm-export-json"></button>
+            </div>
+          </div>
+
+          <div id="rm-add-panel" hidden style="border:1px solid var(--border); background:var(--surface-alt); border-radius:10px; padding:14px; margin-bottom:14px;">
+            <form id="rm-add-form" aria-labelledby="rm-add-heading">
+              <strong id="rm-add-heading" style="font-size:0.9rem;"></strong>
+              <div class="rm-add-grid">
+                <div class="rm-field" style="grid-column: span 2;">
+                  <label for="rm-new-title" id="rm-lbl-new-title"></label>
+                  <input type="text" id="rm-new-title" required>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-theme" id="rm-lbl-new-theme"></label>
+                  <select id="rm-new-theme">
+                    <option value="T1">T1</option>
+                    <option value="T2">T2</option>
+                    <option value="T3">T3</option>
+                    <option value="T4">T4</option>
+                    <option value="T5">T5</option>
+                    <option value="T6">T6</option>
+                  </select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-l" id="rm-lbl-new-l"></label>
+                  <select id="rm-new-l"><option>1</option><option>2</option><option value="3" selected>3</option><option>4</option><option>5</option></select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-i" id="rm-lbl-new-i"></label>
+                  <select id="rm-new-i"><option>1</option><option>2</option><option value="3" selected>3</option><option>4</option><option>5</option></select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-rl" id="rm-lbl-new-rl"></label>
+                  <select id="rm-new-rl"><option>1</option><option value="2" selected>2</option><option>3</option><option>4</option><option>5</option></select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-ri" id="rm-lbl-new-ri"></label>
+                  <select id="rm-new-ri"><option>1</option><option value="2" selected>2</option><option>3</option><option>4</option><option>5</option></select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-status" id="rm-lbl-new-status"></label>
+                  <select id="rm-new-status">
+                    <option value="Open">Open</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Mitigated">Mitigated</option>
+                  </select>
+                </div>
+                <div class="rm-field">
+                  <label for="rm-new-owner" id="rm-lbl-new-owner"></label>
+                  <input type="text" id="rm-new-owner">
+                </div>
+                <div class="rm-field" style="grid-column: span 2;">
+                  <label for="rm-new-ev" id="rm-lbl-new-ev"></label>
+                  <input type="text" id="rm-new-ev">
+                </div>
+                <div class="rm-field" style="grid-column: span 2;">
+                  <label for="rm-new-mit" id="rm-lbl-new-mit"></label>
+                  <input type="text" id="rm-new-mit">
+                </div>
+              </div>
+              <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:12px;">
+                <button type="button" class="btn btn-sm" id="rm-add-cancel"></button>
+                <button type="submit" class="btn btn-primary btn-sm" id="rm-add-submit"></button>
+              </div>
+            </form>
+          </div>
+
+          <search>
+            <div class="filter-row" style="margin-bottom:12px; justify-content:space-between;">
+              <div class="filter-row">
+                <label for="rm-q" class="subtitle" style="font-weight:600;" id="rm-search-lbl"></label>
+                <input id="rm-q" class="input" type="search" style="min-width:220px;">
+                <select id="rm-status-filter" class="select" aria-label="Filter Risk Status"></select>
+              </div>
+              <span class="subtitle" id="rm-reg-count" style="font-weight:600;"></span>
+            </div>
+          </search>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="rm-reg-title">
+            <table>
+              <thead id="rm-thead"></thead>
+              <tbody id="rm-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
 
   <footer id="page-footer"></footer>
@@ -699,7 +1148,7 @@
         darkMode: "Mode Gelap",
         lightMode: "Mode Terang",
         exportCsv: "Ekspor CSV Explorer",
-        tabs: ["Ringkasan & Grafik", "Explorer Insiden (78)", "Analisis Tematik (6)", "RCA (5 Whys & Fishbone)", "Prioritas & Action Board"],
+        tabs: ["Ringkasan & Grafik", "Explorer Insiden (78)", "Analisis Tematik (6)", "RCA (5 Whys & Fishbone)", "Prioritas & Action Board", "Matriks Risiko (8)"],
         kpi: [
           ["Total Item Terkode", "Postingan utama & testimoni Threads"],
           ["Critical + High (P0/P1)", "dari seluruh temuan terklasifikasi"],
@@ -781,7 +1230,66 @@
         kgModeActors: "Tema ↔ Aktor Kunci (Top Handles)",
         kgDefaultReadout: "Arahkan kursor atau fokus pada simpul mana saja untuk menyoroti hubungan; klik simpul untuk memfilter Explorer.",
         kgEmpty: "Tidak ada node untuk filter saat ini.",
-        footer: "Data Meta Threads (25 Okt – 1 Des 2026) | Bahasa UI dapat diganti ID/EN; konten postingan tetap asli ID dengan opsi terjemahan."
+        footer: "Data Meta Threads (25 Okt – 1 Des 2026) | Bahasa UI dapat diganti ID/EN; konten postingan tetap asli ID dengan opsi terjemahan.",
+        rm: {
+          placeholderBadge: "Placeholder Rating (Dapat Disesuaikan)",
+          placeholderNote: "Skor awal per 1 Des 2026 bersifat estimasi baseline; setiap perubahan langsung tersimpan otomatis ke localStorage.",
+          modeInherent: "Inherent Risk (Saat Ini)",
+          modeResidual: "Residual Risk (Pasca-Mitigasi)",
+          resetBtn: "Reset ke Baseline",
+          heatmapTitle: "Heatmap Matriks Risiko 5×5",
+          heatmapSub: (isRes) => `Tampilan ${isRes ? "Residual Risk (Target Pasca-Mitigasi)" : "Inherent Risk (Saat Ini)"} — klik sel atau pill risiko untuk memfilter Risk Register.`,
+          clearSel: "Hapus Filter Matriks",
+          yLevels: { 5: "Hampir Pasti", 4: "Sering", 3: "Mungkin", 2: "Jarang", 1: "Sangat Jarang" },
+          xLevels: { 1: "Minimal", 2: "Minor", 3: "Sedang", 4: "Besar", 5: "Kritis" },
+          axisLabel: "L ↑ / I →",
+          cfgTitle: "Threshold & Bobot Skor",
+          cfgSub: "Ubah batas skor untuk memperbarui warna sel matriks, distribusi KPI, dan badge tingkat risiko secara real-time.",
+          cfgLegend: "Ambang Batas (Score = round(wL×L × wI×I))",
+          lblLow: "Batas Atas Low",
+          lblMed: "Batas Atas Medium",
+          lblHigh: "Batas Atas High",
+          lblWL: "Bobot Likelihood (wL)",
+          lblWI: "Bobot Impact (wI)",
+          cfgReset: "Reset Default (6 / 10 / 16)",
+          critPreview: (highMax, maxS) => `Critical otomatis: ${highMax + 1} – ${maxS}`,
+          cfgInvalidOrder: "Harap pastikan 1 ≤ Low < Medium < High < Skor Maksimum.",
+          cfgInvalidWeight: "Bobot Likelihood & Impact harus antara 0.5 dan 3.0.",
+          focusTitle: "Inspeksi Pilihan Matriks",
+          focusDefault: "Klik sel atau pill (mis. R1) di matriks 5×5 untuk menyaring dan menyoroti risiko terkait pada Risk Register.",
+          focusCell: (l, i, n) => `Sel terpilih (L=${l}, I=${i}): ${n} risiko cocok`,
+          focusRisk: (id, title) => `Risiko terpilih ${id}: ${title}`,
+          regTitle: "Risk Register (Edit Inline)",
+          regSub: "Edit Likelihood, Impact, Target Residual, Status, Owner, dan Mitigasi langsung di tabel.",
+          addBtn: "+ Tambah Risiko",
+          addHeading: "Tambah Entri Risiko Baru",
+          lblNewTitle: "Judul Risiko *",
+          lblNewTheme: "Tema",
+          lblNewL: "Inherent L (1–5)",
+          lblNewI: "Inherent I (1–5)",
+          lblNewRl: "Target Residual L",
+          lblNewRi: "Target Residual I",
+          lblNewStatus: "Status",
+          lblNewOwner: "Owner",
+          lblNewEv: "Bukti / Referensi Threads",
+          lblNewMit: "Rencana Mitigasi / Kode Action",
+          addCancel: "Batal",
+          addSubmit: "Simpan Risiko",
+          exportCsv: "Ekspor CSV",
+          exportJson: "Ekspor JSON",
+          searchLbl: "Cari Register:",
+          searchPlaceholder: "Cari ID (R1), judul, owner, bukti, atau kode aksi...",
+          allStatuses: "Semua Status",
+          regCount: (vis, tot) => `Menampilkan ${vis} dari ${tot} risiko`,
+          cols: ["ID / Tema", "Risiko & Bukti Threads", "Inherent (L × I)", "Target Residual (L × I)", "Status", "Owner", "Mitigasi & Action Link", "Aksi"],
+          deleteBtn: "Hapus",
+          emptyReg: "Tidak ada risiko yang sesuai dengan filter saat ini.",
+          kpiLabels: ["Total Risiko", "Distribusi Tingkat Risiko", "Rata-rata Skor Risiko", "Status Penanganan"],
+          kpiMetaPlaceholder: "Basis baseline per 1 Des 2026 (dapat disesuaikan)",
+          kpiMetaAvg: (otherLbl, otherAvg) => `vs ${otherLbl}: ${otherAvg}`,
+          kpiMetaStatus: (openC, progC, mitC) => `${openC} Open · ${progC} In Progress · ${mitC} Mitigated`,
+          tierNames: { Low: "Low", Medium: "Medium", High: "High", Critical: "Critical" }
+        }
       },
       en: {
         subtitle: "Observation Window: Oct 25 – Dec 1, 2026 | 78 Coded Items | Bilingual Findings & UI (Original Posts Preserved in ID + Translate Option)",
@@ -789,7 +1297,7 @@
         darkMode: "Dark Mode",
         lightMode: "Light Mode",
         exportCsv: "Export Explorer CSV",
-        tabs: ["Overview & Charts", "Incident Explorer (78)", "Thematic Analysis (6)", "RCA (5 Whys & Fishbone)", "Prioritization & Action Board"],
+        tabs: ["Overview & Charts", "Incident Explorer (78)", "Thematic Analysis (6)", "RCA (5 Whys & Fishbone)", "Prioritization & Action Board", "Risk Matrix (8)"],
         kpi: [
           ["Total Coded Items", "Original posts & substantive Threads replies"],
           ["Critical + High (P0/P1)", "of all classified findings"],
@@ -871,7 +1379,66 @@
         kgModeActors: "Themes ↔ Key Actors (Top Handles)",
         kgDefaultReadout: "Hover or focus on any node to highlight its connections; click a node to filter the Explorer table.",
         kgEmpty: "No nodes match the current filters.",
-        footer: "Meta Threads Data (Oct 25 – Dec 1, 2026) | Switch UI/findings between ID & EN; original posts remain in Indonesian with on-demand translation."
+        footer: "Meta Threads Data (Oct 25 – Dec 1, 2026) | Switch UI/findings between ID & EN; original posts remain in Indonesian with on-demand translation.",
+        rm: {
+          placeholderBadge: "Placeholder Rating (Adjustable)",
+          placeholderNote: "Initial scores as of Dec 1, 2026 are baseline estimates; any edits auto-save immediately to localStorage.",
+          modeInherent: "Inherent Risk (Current)",
+          modeResidual: "Residual Risk (Post-Mitigation)",
+          resetBtn: "Reset to Baseline",
+          heatmapTitle: "5×5 Risk Heatmap Matrix",
+          heatmapSub: (isRes) => `Viewing ${isRes ? "Residual Risk (Post-Mitigation Target)" : "Inherent Risk (Current)"} — click any cell or risk pill to filter the Risk Register.`,
+          clearSel: "Clear Matrix Filter",
+          yLevels: { 5: "Almost Certain", 4: "Likely", 3: "Possible", 2: "Unlikely", 1: "Rare" },
+          xLevels: { 1: "Minimal", 2: "Minor", 3: "Moderate", 4: "Major", 5: "Critical" },
+          axisLabel: "L ↑ / I →",
+          cfgTitle: "Configurable Thresholds & Weights",
+          cfgSub: "Edit score boundaries to dynamically update heatmap cell colors, KPI distribution, and tier badges.",
+          cfgLegend: "Cutoffs (Score = round(wL×L × wI×I))",
+          lblLow: "Low Max Score",
+          lblMed: "Medium Max Score",
+          lblHigh: "High Max Score",
+          lblWL: "Likelihood Weight (wL)",
+          lblWI: "Impact Weight (wI)",
+          cfgReset: "Reset Defaults (6 / 10 / 16)",
+          critPreview: (highMax, maxS) => `Critical auto-range: ${highMax + 1} – ${maxS}`,
+          cfgInvalidOrder: "Ensure 1 ≤ Low < Medium < High < Max Possible Score.",
+          cfgInvalidWeight: "Likelihood & Impact weights must stay between 0.5 and 3.0.",
+          focusTitle: "Matrix Selection Inspector",
+          focusDefault: "Click any 5×5 cell or pill (e.g. R1) to filter and highlight matching entries in the Risk Register.",
+          focusCell: (l, i, n) => `Selected cell (L=${l}, I=${i}): ${n} matching risk(s)`,
+          focusRisk: (id, title) => `Selected risk ${id}: ${title}`,
+          regTitle: "Inline-Editable Risk Register",
+          regSub: "Edit Likelihood, Impact, Target Residual, Status, Owner, and Mitigation inline.",
+          addBtn: "+ Add Risk",
+          addHeading: "Add New Risk Entry",
+          lblNewTitle: "Risk Title *",
+          lblNewTheme: "Theme",
+          lblNewL: "Inherent L (1–5)",
+          lblNewI: "Inherent I (1–5)",
+          lblNewRl: "Target Residual L",
+          lblNewRi: "Target Residual I",
+          lblNewStatus: "Status",
+          lblNewOwner: "Owner",
+          lblNewEv: "Threads Evidence / References",
+          lblNewMit: "Mitigation Plan / Action Code",
+          addCancel: "Cancel",
+          addSubmit: "Save Risk",
+          exportCsv: "Export CSV",
+          exportJson: "Export JSON",
+          searchLbl: "Search Register:",
+          searchPlaceholder: "Search ID (R1), title, owner, evidence, or action code...",
+          allStatuses: "All Statuses",
+          regCount: (vis, tot) => `Showing ${vis} of ${tot} risks`,
+          cols: ["ID / Theme", "Risk & Threads Evidence", "Inherent (L × I)", "Target Residual (L × I)", "Status", "Owner", "Mitigation & Action Link", "Action"],
+          deleteBtn: "Delete",
+          emptyReg: "No risks match the current filters.",
+          kpiLabels: ["Total Risks", "Risk Tier Distribution", "Average Risk Score", "Remediation Status"],
+          kpiMetaPlaceholder: "Baseline placeholder as of Dec 1, 2026 (adjustable)",
+          kpiMetaAvg: (otherLbl, otherAvg) => `vs ${otherLbl}: ${otherAvg}`,
+          kpiMetaStatus: (openC, progC, mitC) => `${openC} Open · ${progC} In Progress · ${mitC} Mitigated`,
+          tierNames: { Low: "Low", Medium: "Medium", High: "High", Critical: "Critical" }
+        }
       }
     };
 
@@ -1972,6 +2539,672 @@
       URL.revokeObjectURL(a.href);
     });
 
+    // =========================================================================
+    // RISK MATRIX MODULE
+    // =========================================================================
+    const RISK_STORAGE_KEY = "bc_crisis_risk_matrix_v1";
+    const DEFAULT_RISK_CONFIG = { lowMax: 6, medMax: 10, highMax: 16, wL: 1.0, wI: 1.0 };
+    const DEFAULT_RISKS = [
+      {
+        id: "R1", theme: "T1",
+        title: "Scoring Opacity & Tutor Boycott (T1)",
+        title_en: "Scoring Opacity & Tutor Boycott (T1)",
+        l: 4, i: 5, resL: 2, resI: 4, status: "Open",
+        owner: "Academic QA Lead",
+        evidence: "24 item, 196.9K views (@qhajarahmad 151K views, @rennyanggraini, @gustirapahlevi, pembalikan EOR @ddokiii & @uusmayantivivi)",
+        evidence_en: "24 items, 196.9K views (@qhajarahmad 151K views, @rennyanggraini, @gustirapahlevi, EOR reversals @ddokiii & @uusmayantivivi)",
+        mitigation: "QA-02 (Audit pembalikan EOR 4 bulan Agu–Nov 2026) + private tutor briefing",
+        mitigation_en: "QA-02 (4-month Aug–Nov 2026 EOR reversal audit) + private tutor briefing",
+        isPlaceholder: true
+      },
+      {
+        id: "R2", theme: "T1",
+        title: "Examiner Calibration / Nationality Narrative (T1 Gelombang 2)",
+        title_en: "Examiner Calibration / Nationality Narrative (T1 Wave 2)",
+        l: 4, i: 4, resL: 2, resI: 3, status: "Open",
+        owner: "Regional Assessment QA",
+        evidence: "Lonjakan 29 Nov–1 Des (@darwin222496 4.9K views, @sarcenatanael, @yogaaditama_ava, @thriveward)",
+        evidence_en: "Nov 29–Dec 1 surge (@darwin222496 4.9K views, @sarcenatanael, @yogaaditama_ava, @thriveward)",
+        mitigation: "Review kalibrasi examiner & briefing tidak langsung ke mitra pengajar",
+        mitigation_en: "Examiner calibration review & indirect tutor partner briefing",
+        isPlaceholder: true
+      },
+      {
+        id: "R3", theme: "T2",
+        title: "Online Speaking Tech Drops & Forced All-Skills Retake (T2)",
+        title_en: "Online Speaking Tech Drops & Forced All-Skills Retake (T2)",
+        l: 3, i: 4, resL: 1, resI: 3, status: "In Progress",
+        owner: "IT & Test Governance",
+        evidence: "7 item, 111 likes (@uswa_aftah ulang semua skill, @anggilani putus di 70%, @dreamingdreamy_)",
+        evidence_en: "7 items, 111 likes (@uswa_aftah all-skills retake, @anggilani drop at 70%, @dreamingdreamy_)",
+        mitigation: "QA-01 (Kebijakan Single-Skill Remediation) + IT-01 (Failover & verifikasi upload rekaman)",
+        mitigation_en: "QA-01 (Single-Skill Remediation Policy) + IT-01 (Failover & recording upload verification)",
+        isPlaceholder: true
+      },
+      {
+        id: "R4", theme: "T3",
+        title: "Branch Hardware, Acoustics & Staff Conduct (T3)",
+        title_en: "Branch Hardware, Acoustics & Staff Conduct (T3)",
+        l: 3, i: 3, resL: 1, resI: 2, status: "In Progress",
+        owner: "Branch Ops & HR",
+        evidence: "9 item (@vanilllaaaes layar gelap, @nadyameriza headset bocor, @impiecka Unimed tanpa sekat, @odilapaskaa)",
+        evidence_en: "9 items (@vanilllaaaes dark screen, @nadyameriza leaking headset, @impiecka Unimed open room, @odilapaskaa)",
+        mitigation: "OPS-02 (Audit QA mendadak Jogja, Bandung, Salemba, Unimed) + SDM-01 (SOP Anti-Blaming)",
+        mitigation_en: "OPS-02 (Spot QA audit Jogja, Bandung, Salemba, Unimed) + SDM-01 (Anti-Blaming SOP)",
+        isPlaceholder: true
+      },
+      {
+        id: "R5", theme: "T4",
+        title: "Result Delays & Scholarship TRF Verification (T4)",
+        title_en: "Result Delays & Scholarship TRF Verification (T4)",
+        l: 2, i: 5, resL: 1, resI: 4, status: "In Progress",
+        owner: "Customer Care & Ops",
+        evidence: "4 item (@ydharma hasil 14 Nov tertunda, @cassandra_renata status portal beasiswa)",
+        evidence_en: "4 items (@ydharma pending Nov 14 results, @cassandra_renata scholarship portal status)",
+        mitigation: "OPS-01 (Selesaikan backlog hasil 14 Nov & jalur cepat verifikasi TRF beasiswa)",
+        mitigation_en: "OPS-01 (Clear Nov 14 result backlog & fast-track scholarship TRF verification)",
+        isPlaceholder: true
+      },
+      {
+        id: "R6", theme: "T5",
+        title: "Pre-Test Anxiety & Unflagged City Spillover (T5)",
+        title_en: "Pre-Test Anxiety & Unflagged City Spillover (T5)",
+        l: 4, i: 2, resL: 2, resI: 2, status: "Open",
+        owner: "Candidate Experience",
+        evidence: "11 item Anxious/Mixed (@dtdelfyan BC UNP Padang, @fudreee, @phdwith.er, @going_to974)",
+        evidence_en: "11 Anxious/Mixed items (@dtdelfyan BC UNP Padang, @fudreee, @phdwith.er, @going_to974)",
+        mitigation: "OPS-03 (Infografis aturan headset Speaking online di email H-3) + ekspektasi pra-tes",
+        mitigation_en: "OPS-03 (H-3 email infographic on mandatory online Speaking headsets) + pre-test expectations",
+        isPlaceholder: true
+      },
+      {
+        id: "R7", theme: "T5",
+        title: "Competitor Amplification / IDP Positioning (T5)",
+        title_en: "Competitor Amplification / IDP Positioning (T5)",
+        l: 3, i: 2, resL: 2, resI: 2, status: "Open",
+        owner: "Stakeholder Comms",
+        evidence: "2 item (@englishstudio promo IDP 25 Nov, 2K views)",
+        evidence_en: "2 items (@englishstudio Nov 25 IDP promo, 2K views)",
+        mitigation: "Pantau share-of-voice; hindari pernyataan defensif di publik",
+        mitigation_en: "Monitor share-of-voice; avoid defensive public statements",
+        isPlaceholder: true
+      },
+      {
+        id: "R8", theme: "T3/T6",
+        title: "Mock-to-Live Audio Speed & UI Friction (T3/T6)",
+        title_en: "Mock-to-Live Audio Speed & UI Friction (T3/T6)",
+        l: 2, i: 2, resL: 1, resI: 1, status: "Open",
+        owner: "Candidate Experience",
+        evidence: "3 item (@yuniskameis kecepatan audio Listening, @jarumose ukuran font mock, @camer0610)",
+        evidence_en: "3 items (@yuniskameis Listening audio speed, @jarumose mock font size, @camer0610)",
+        mitigation: "Tambahkan catatan pacing & tampilan antarmuka di platform IELTS Ready Premium",
+        mitigation_en: "Add audio pacing & UI layout orientation notes on IELTS Ready Premium",
+        isPlaceholder: true
+      }
+    ];
+
+    function loadRiskState() {
+      try {
+        const raw = localStorage.getItem(RISK_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.risks) && parsed.config) {
+            return {
+              risks: parsed.risks,
+              config: { ...DEFAULT_RISK_CONFIG, ...parsed.config },
+              mode: parsed.mode === "residual" ? "residual" : "inherent"
+            };
+          }
+        }
+      } catch {}
+      return {
+        risks: structuredClone(DEFAULT_RISKS),
+        config: { ...DEFAULT_RISK_CONFIG },
+        mode: "inherent"
+      };
+    }
+
+    let riskState = loadRiskState();
+    let riskFilter = { query: "", status: "ALL", cell: null, riskId: null };
+
+    function saveRiskState() {
+      try { localStorage.setItem(RISK_STORAGE_KEY, JSON.stringify(riskState)); } catch {}
+    }
+
+    function calcRiskScore(l, i, cfg = riskState.config) {
+      return Math.round((Number(l) * Number(cfg.wL)) * (Number(i) * Number(cfg.wI)));
+    }
+
+    function getMaxRiskScore(cfg = riskState.config) {
+      return calcRiskScore(5, 5, cfg);
+    }
+
+    function getRiskTier(score, cfg = riskState.config) {
+      if (score <= cfg.lowMax) return "Low";
+      if (score <= cfg.medMax) return "Medium";
+      if (score <= cfg.highMax) return "High";
+      return "Critical";
+    }
+
+    function getActiveCoords(r) {
+      return riskState.mode === "residual" ? { l: r.resL, i: r.resI } : { l: r.l, i: r.i };
+    }
+
+    function extractActionCodes(mit) {
+      const matches = String(mit || "").match(/\b(OPS|QA|IT|SDM)-\d+\b/g);
+      return matches ? [...new Set(matches)] : [];
+    }
+
+    function renderRiskMatrix() {
+      const rm = I18N[lang].rm;
+      const cfg = riskState.config;
+      const isRes = riskState.mode === "residual";
+      const maxScore = getMaxRiskScore(cfg);
+
+      document.getElementById("tab-risk").textContent = `${lang === "en" ? "Risk Matrix" : "Matriks Risiko"} (${riskState.risks.length})`;
+      document.getElementById("rm-placeholder-badge").textContent = rm.placeholderBadge;
+      document.getElementById("rm-placeholder-note").textContent = rm.placeholderNote;
+      document.getElementById("rm-mode-inherent").textContent = rm.modeInherent;
+      document.getElementById("rm-mode-residual").textContent = rm.modeResidual;
+      document.getElementById("rm-mode-inherent").setAttribute("aria-pressed", String(!isRes));
+      document.getElementById("rm-mode-residual").setAttribute("aria-pressed", String(isRes));
+      document.getElementById("rm-reset-btn").textContent = rm.resetBtn;
+
+      document.getElementById("rm-heatmap-title").textContent = rm.heatmapTitle;
+      document.getElementById("rm-heatmap-sub").textContent = rm.heatmapSub(isRes);
+      const clearSelBtn = document.getElementById("rm-clear-sel");
+      clearSelBtn.textContent = rm.clearSel;
+      clearSelBtn.hidden = !(riskFilter.cell || riskFilter.riskId);
+
+      // Config form labels & current values
+      document.getElementById("rm-cfg-title").textContent = rm.cfgTitle;
+      document.getElementById("rm-cfg-sub").textContent = rm.cfgSub;
+      document.getElementById("rm-cfg-legend").textContent = rm.cfgLegend;
+      document.getElementById("rm-lbl-thr-low").textContent = rm.lblLow;
+      document.getElementById("rm-lbl-thr-med").textContent = rm.lblMed;
+      document.getElementById("rm-lbl-thr-high").textContent = rm.lblHigh;
+      document.getElementById("rm-lbl-w-l").textContent = rm.lblWL;
+      document.getElementById("rm-lbl-w-i").textContent = rm.lblWI;
+      document.getElementById("rm-cfg-reset").textContent = rm.cfgReset;
+      document.getElementById("rm-cfg-crit-preview").textContent = rm.critPreview(cfg.highMax, maxScore);
+
+      const thrLowIn = document.getElementById("rm-thr-low");
+      const thrMedIn = document.getElementById("rm-thr-med");
+      const thrHighIn = document.getElementById("rm-thr-high");
+      const wLIn = document.getElementById("rm-w-l");
+      const wIIn = document.getElementById("rm-w-i");
+      if (document.activeElement !== thrLowIn) thrLowIn.value = cfg.lowMax;
+      if (document.activeElement !== thrMedIn) thrMedIn.value = cfg.medMax;
+      if (document.activeElement !== thrHighIn) thrHighIn.value = cfg.highMax;
+      if (document.activeElement !== wLIn) wLIn.value = cfg.wL;
+      if (document.activeElement !== wIIn) wIIn.value = cfg.wI;
+
+      // Compute KPIs across all risks
+      const scored = riskState.risks.map(r => {
+        const coords = getActiveCoords(r);
+        const s = calcRiskScore(coords.l, coords.i, cfg);
+        const otherCoords = isRes ? { l: r.l, i: r.i } : { l: r.resL, i: r.resI };
+        const otherS = calcRiskScore(otherCoords.l, otherCoords.i, cfg);
+        return { r, coords, s, tier: getRiskTier(s, cfg), otherS };
+      });
+      const tierCounts = { Critical: 0, High: 0, Medium: 0, Low: 0 };
+      const statusCounts = { "Open": 0, "In Progress": 0, "Mitigated": 0 };
+      let sumScore = 0, sumOther = 0;
+      scored.forEach(x => {
+        tierCounts[x.tier] += 1;
+        statusCounts[x.r.status] = (statusCounts[x.r.status] || 0) + 1;
+        sumScore += x.s;
+        sumOther += x.otherS;
+      });
+      const avgScore = scored.length ? (sumScore / scored.length).toFixed(1) : "0.0";
+      const avgOther = scored.length ? (sumOther / scored.length).toFixed(1) : "0.0";
+      const otherModeLbl = isRes ? (lang === "en" ? "Inherent avg" : "Rata2 Inherent") : (lang === "en" ? "Residual target avg" : "Target Residual");
+      const placeholderCount = riskState.risks.filter(r => r.isPlaceholder).length;
+
+      document.getElementById("rm-kpi-grid").innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(rm.kpiLabels[0])}</div>
+          <div class="kpi-value">${riskState.risks.length}</div>
+          <div class="kpi-meta">${placeholderCount ? escapeHtml(rm.kpiMetaPlaceholder) : escapeHtml(isRes ? rm.modeResidual : rm.modeInherent)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(rm.kpiLabels[1])}</div>
+          <div class="kpi-value" style="font-size:1.25rem; padding-top:4px;">${tierCounts.Critical}C · ${tierCounts.High}H · ${tierCounts.Medium}M · ${tierCounts.Low}L</div>
+          <div class="kpi-meta">${escapeHtml(isRes ? rm.modeResidual : rm.modeInherent)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(rm.kpiLabels[2])}</div>
+          <div class="kpi-value">${avgScore} <span class="subtitle" style="font-size:0.85rem;">/ ${maxScore}</span></div>
+          <div class="kpi-meta">${escapeHtml(rm.kpiMetaAvg(otherModeLbl, avgOther))}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${escapeHtml(rm.kpiLabels[3])}</div>
+          <div class="kpi-value" style="font-size:1.35rem; padding-top:2px;">${statusCounts["Open"]} / ${statusCounts["In Progress"]} / ${statusCounts["Mitigated"]}</div>
+          <div class="kpi-meta">${escapeHtml(rm.kpiMetaStatus(statusCounts["Open"], statusCounts["In Progress"], statusCounts["Mitigated"]))}</div>
+        </div>
+      `;
+
+      // Render 5x5 Heatmap Matrix (Y = 5..1, X = 1..5)
+      let matrixHtml = "";
+      for (let l = 5; l >= 1; l--) {
+        matrixHtml += `<div class="rm-axis-y"><strong>L${l}</strong><span>${escapeHtml(rm.yLevels[l])}</span></div>`;
+        for (let i = 1; i <= 5; i++) {
+          const score = calcRiskScore(l, i, cfg);
+          const tier = getRiskTier(score, cfg);
+          const cellSelected = riskFilter.cell && riskFilter.cell.l === l && riskFilter.cell.i === i;
+          const cellRisks = scored.filter(x => x.coords.l === l && x.coords.i === i);
+          matrixHtml += `
+            <div class="rm-cell rm-tier-${tier} ${cellSelected ? "is-selected" : ""}" data-cell-l="${l}" data-cell-i="${i}">
+              <div class="rm-cell-top">
+                <button type="button" class="rm-cell-btn" data-cell-l="${l}" data-cell-i="${i}" aria-label="${escapeHtml(`L${l} × I${i} = ${score} (${tier}), ${cellRisks.length} risks`)}">${score}</button>
+              </div>
+              <div class="rm-pills">
+                ${cellRisks.map(x => `<button type="button" class="rm-pill ${riskFilter.riskId === x.r.id ? "is-selected" : ""}" data-risk-id="${escapeHtml(x.r.id)}" title="${escapeHtml(lang === "en" ? (x.r.title_en || x.r.title) : x.r.title)}">${escapeHtml(x.r.id)}</button>`).join("")}
+              </div>
+            </div>
+          `;
+        }
+      }
+      matrixHtml += `<div class="rm-axis-corner">${escapeHtml(rm.axisLabel)}</div>`;
+      for (let i = 1; i <= 5; i++) {
+        matrixHtml += `<div class="rm-axis-x"><strong>I${i}</strong><br><span>${escapeHtml(rm.xLevels[i])}</span></div>`;
+      }
+      document.getElementById("rm-matrix").innerHTML = matrixHtml;
+
+      document.getElementById("rm-legend").innerHTML = [
+        ["Low", `1–${cfg.lowMax}`],
+        ["Medium", `${cfg.lowMax + 1}–${cfg.medMax}`],
+        ["High", `${cfg.medMax + 1}–${cfg.highMax}`],
+        ["Critical", `${cfg.highMax + 1}–${maxScore}`]
+      ].map(([tier, rng]) => `<span class="rm-legend-chip rm-tier-${tier}">${escapeHtml(rm.tierNames[tier])} (${rng}) · ${tierCounts[tier]}</span>`).join("");
+
+      // Wire matrix cell & pill clicks
+      document.querySelectorAll("#rm-matrix .rm-cell").forEach(cell => {
+        cell.addEventListener("click", (e) => {
+          if (e.target.closest(".rm-pill")) return;
+          const l = Number(cell.dataset.cellL);
+          const i = Number(cell.dataset.cellI);
+          const same = riskFilter.cell && riskFilter.cell.l === l && riskFilter.cell.i === i;
+          riskFilter.cell = same ? null : { l, i };
+          riskFilter.riskId = null;
+          renderRiskMatrix();
+        });
+      });
+      document.querySelectorAll("#rm-matrix .rm-pill").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const id = btn.dataset.riskId;
+          riskFilter.riskId = riskFilter.riskId === id ? null : id;
+          riskFilter.cell = null;
+          renderRiskMatrix();
+          if (riskFilter.riskId) {
+            const row = document.querySelector(`#rm-tbody tr[data-risk-id="${CSS.escape(riskFilter.riskId)}"]`);
+            if (row) row.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        });
+      });
+
+      // Selection Inspector Card
+      document.getElementById("rm-focus-title").textContent = rm.focusTitle;
+      const focusEl = document.getElementById("rm-focus-body");
+      if (riskFilter.riskId) {
+        const match = scored.find(x => x.r.id === riskFilter.riskId);
+        if (match) {
+          const titleTxt = lang === "en" ? (match.r.title_en || match.r.title) : match.r.title;
+          const evTxt = lang === "en" ? (match.r.evidence_en || match.r.evidence) : match.r.evidence;
+          const mitTxt = lang === "en" ? (match.r.mitigation_en || match.r.mitigation) : match.r.mitigation;
+          focusEl.innerHTML = `
+            <p style="margin:0 0 6px; font-weight:700; color:var(--text);">${escapeHtml(rm.focusRisk(match.r.id, titleTxt))}</p>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+              <span class="badge rm-tier-${match.tier}">${match.tier} (${match.s})</span>
+              <span class="badge rm-status-${escapeHtml(match.r.status)}">${escapeHtml(match.r.status)}</span>
+              <span class="subtitle">${escapeHtml(match.r.owner || "—")}</span>
+            </div>
+            <p style="margin:0 0 4px;">${escapeHtml(evTxt)}</p>
+            <p style="margin:0;"><strong>${lang === "en" ? "Mitigation:" : "Mitigasi:"}</strong> ${escapeHtml(mitTxt)}</p>
+          `;
+        }
+      } else if (riskFilter.cell) {
+        const cellMatches = scored.filter(x => x.coords.l === riskFilter.cell.l && x.coords.i === riskFilter.cell.i);
+        focusEl.innerHTML = `
+          <p style="margin:0 0 6px; font-weight:700; color:var(--text);">${escapeHtml(rm.focusCell(riskFilter.cell.l, riskFilter.cell.i, cellMatches.length))}</p>
+          ${cellMatches.length ? `<ul style="margin:0; padding-left:18px;">${cellMatches.map(x => `<li><strong>${escapeHtml(x.r.id)}</strong> — ${escapeHtml(lang === "en" ? (x.r.title_en || x.r.title) : x.r.title)}</li>`).join("")}</ul>` : `<p style="margin:0;">${escapeHtml(rm.emptyReg)}</p>`}
+        `;
+      } else {
+        focusEl.textContent = rm.focusDefault;
+      }
+
+      // Register header & controls
+      document.getElementById("rm-reg-title").textContent = rm.regTitle;
+      document.getElementById("rm-reg-sub").textContent = rm.regSub;
+      document.getElementById("rm-toggle-add").textContent = rm.addBtn;
+      document.getElementById("rm-add-heading").textContent = rm.addHeading;
+      document.getElementById("rm-lbl-new-title").textContent = rm.lblNewTitle;
+      document.getElementById("rm-lbl-new-theme").textContent = rm.lblNewTheme;
+      document.getElementById("rm-lbl-new-l").textContent = rm.lblNewL;
+      document.getElementById("rm-lbl-new-i").textContent = rm.lblNewI;
+      document.getElementById("rm-lbl-new-rl").textContent = rm.lblNewRl;
+      document.getElementById("rm-lbl-new-ri").textContent = rm.lblNewRi;
+      document.getElementById("rm-lbl-new-status").textContent = rm.lblNewStatus;
+      document.getElementById("rm-lbl-new-owner").textContent = rm.lblNewOwner;
+      document.getElementById("rm-lbl-new-ev").textContent = rm.lblNewEv;
+      document.getElementById("rm-lbl-new-mit").textContent = rm.lblNewMit;
+      document.getElementById("rm-add-cancel").textContent = rm.addCancel;
+      document.getElementById("rm-add-submit").textContent = rm.addSubmit;
+      document.getElementById("rm-export-csv").textContent = rm.exportCsv;
+      document.getElementById("rm-export-json").textContent = rm.exportJson;
+      document.getElementById("rm-search-lbl").textContent = rm.searchLbl;
+      document.getElementById("rm-q").placeholder = rm.searchPlaceholder;
+
+      const statusSel = document.getElementById("rm-status-filter");
+      const prevSt = riskFilter.status;
+      statusSel.innerHTML = `<option value="ALL">${escapeHtml(rm.allStatuses)}</option>` +
+        ["Open", "In Progress", "Mitigated"].map(s => `<option value="${s}">${s}</option>`).join("");
+      statusSel.value = prevSt;
+
+      document.getElementById("rm-thead").innerHTML = `<tr>${rm.cols.map(c => `<th>${escapeHtml(c)}</th>`).join("")}</tr>`;
+
+      // Filter risks for Register
+      const q = riskFilter.query.trim().toLowerCase();
+      const visible = scored.filter(x => {
+        if (riskFilter.status !== "ALL" && x.r.status !== riskFilter.status) return false;
+        if (riskFilter.riskId && x.r.id !== riskFilter.riskId) return false;
+        if (riskFilter.cell && (x.coords.l !== riskFilter.cell.l || x.coords.i !== riskFilter.cell.i)) return false;
+        if (q) {
+          const hay = `${x.r.id} ${x.r.theme} ${x.r.title} ${x.r.title_en || ""} ${x.r.owner} ${x.r.evidence} ${x.r.evidence_en || ""} ${x.r.mitigation} ${x.r.mitigation_en || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("rm-reg-count").textContent = rm.regCount(visible.length, riskState.risks.length);
+      const tbody = document.getElementById("rm-tbody");
+      if (!visible.length) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:24px;" class="subtitle">${escapeHtml(rm.emptyReg)}</td></tr>`;
+        return;
+      }
+
+      const opts15 = (val) => [1, 2, 3, 4, 5].map(n => `<option value="${n}" ${val === n ? "selected" : ""}>${n}</option>`).join("");
+      tbody.innerHTML = visible.map(({ r }) => {
+        const inhScore = calcRiskScore(r.l, r.i, cfg);
+        const inhTier = getRiskTier(inhScore, cfg);
+        const resScore = calcRiskScore(r.resL, r.resI, cfg);
+        const resTier = getRiskTier(resScore, cfg);
+        const titleTxt = lang === "en" ? (r.title_en || r.title) : r.title;
+        const evTxt = lang === "en" ? (r.evidence_en || r.evidence) : r.evidence;
+        const mitTxt = lang === "en" ? (r.mitigation_en || r.mitigation) : r.mitigation;
+        const actionCodes = extractActionCodes(mitTxt);
+        const isHi = riskFilter.riskId === r.id;
+
+        return `
+          <tr data-risk-id="${escapeHtml(r.id)}" class="${isHi ? "rm-row-highlight" : ""}">
+            <td>
+              <strong>${escapeHtml(r.id)}</strong><br>
+              <span class="badge" style="background:var(--accent-soft); color:var(--accent); margin-top:4px;">${escapeHtml(r.theme || "—")}</span>
+              ${r.isPlaceholder ? `<br><span class="subtitle" style="font-size:0.7rem;" title="${escapeHtml(rm.placeholderBadge)}">Placeholder</span>` : ""}
+            </td>
+            <td style="min-width:210px;">
+              <strong>${escapeHtml(titleTxt)}</strong>
+              <div class="subtitle" style="margin-top:4px;">${escapeHtml(evTxt)}</div>
+            </td>
+            <td style="min-width:130px;">
+              <div style="display:flex; gap:4px; align-items:center; flex-wrap:wrap;">
+                <label class="subtitle">L <select class="rm-inline-select rm-num-edit" data-field="l" aria-label="${escapeHtml(r.id)} Inherent Likelihood">${opts15(r.l)}</select></label>
+                <label class="subtitle">I <select class="rm-inline-select rm-num-edit" data-field="i" aria-label="${escapeHtml(r.id)} Inherent Impact">${opts15(r.i)}</select></label>
+              </div>
+              <div style="margin-top:5px;"><span class="badge rm-tier-${inhTier}">${inhScore} (${inhTier})</span></div>
+            </td>
+            <td style="min-width:130px;">
+              <div style="display:flex; gap:4px; align-items:center; flex-wrap:wrap;">
+                <label class="subtitle">L <select class="rm-inline-select rm-num-edit" data-field="resL" aria-label="${escapeHtml(r.id)} Target Residual Likelihood">${opts15(r.resL)}</select></label>
+                <label class="subtitle">I <select class="rm-inline-select rm-num-edit" data-field="resI" aria-label="${escapeHtml(r.id)} Target Residual Impact">${opts15(r.resI)}</select></label>
+              </div>
+              <div style="margin-top:5px;"><span class="badge rm-tier-${resTier}">${resScore} (${resTier})</span></div>
+            </td>
+            <td>
+              <select class="rm-inline-select rm-status-edit rm-status-${escapeHtml(r.status)}" aria-label="${escapeHtml(r.id)} Status">
+                ${["Open", "In Progress", "Mitigated"].map(st => `<option value="${st}" ${r.status === st ? "selected" : ""}>${st}</option>`).join("")}
+              </select>
+            </td>
+            <td>
+              <input type="text" class="rm-inline-input rm-text-edit" data-field="owner" value="${escapeHtml(r.owner || "")}" aria-label="${escapeHtml(r.id)} Owner">
+            </td>
+            <td>
+              <textarea class="rm-inline-area rm-text-edit" data-field="${lang === "en" ? "mitigation_en" : "mitigation"}" aria-label="${escapeHtml(r.id)} Mitigation">${escapeHtml(mitTxt)}</textarea>
+              <div>
+                ${actionCodes.map(code => `<button type="button" class="rm-action-link" data-action-code="${escapeHtml(code)}">↗ ${escapeHtml(code)}</button>`).join("")}
+              </div>
+            </td>
+            <td>
+              <button type="button" class="btn btn-sm rm-del-btn" aria-label="${escapeHtml(rm.deleteBtn + " " + r.id)}">${escapeHtml(rm.deleteBtn)}</button>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      // Wire row inline controls
+      tbody.querySelectorAll("tr[data-risk-id]").forEach(row => {
+        const rid = row.dataset.riskId;
+        const rObj = riskState.risks.find(x => x.id === rid);
+        if (!rObj) return;
+
+        row.querySelectorAll(".rm-num-edit").forEach(sel => sel.addEventListener("change", () => {
+          rObj[sel.dataset.field] = Number(sel.value);
+          rObj.isPlaceholder = false;
+          saveRiskState();
+          renderRiskMatrix();
+        }));
+
+        row.querySelector(".rm-status-edit").addEventListener("change", (e) => {
+          rObj.status = e.target.value;
+          saveRiskState();
+          renderRiskMatrix();
+        });
+
+        row.querySelectorAll(".rm-text-edit").forEach(inp => {
+          inp.addEventListener("input", () => {
+            const fld = inp.dataset.field;
+            rObj[fld] = inp.value;
+            if (fld === "mitigation" && !rObj.mitigation_en) rObj.mitigation_en = inp.value;
+            saveRiskState();
+          });
+          inp.addEventListener("change", () => {
+            saveRiskState();
+            renderRiskMatrix();
+          });
+        });
+
+        row.querySelectorAll(".rm-action-link").forEach(btn => btn.addEventListener("click", () => {
+          const code = btn.dataset.actionCode;
+          boardFilter.query = code;
+          document.getElementById("board-q").value = code;
+          renderBoard();
+          activateTab(document.getElementById("tab-board"), true);
+        }));
+
+        row.querySelector(".rm-del-btn").addEventListener("click", () => {
+          riskState.risks = riskState.risks.filter(x => x.id !== rid);
+          if (riskFilter.riskId === rid) riskFilter.riskId = null;
+          saveRiskState();
+          renderRiskMatrix();
+        });
+      });
+    }
+
+    // Risk Matrix Global Controls
+    document.querySelectorAll(".rm-view-btn").forEach(btn => btn.addEventListener("click", () => {
+      riskState.mode = btn.dataset.rmmode;
+      saveRiskState();
+      renderRiskMatrix();
+    }));
+
+    document.getElementById("rm-clear-sel").addEventListener("click", () => {
+      riskFilter.cell = null;
+      riskFilter.riskId = null;
+      renderRiskMatrix();
+    });
+
+    document.getElementById("rm-reset-btn").addEventListener("click", () => {
+      riskState = {
+        risks: structuredClone(DEFAULT_RISKS),
+        config: { ...DEFAULT_RISK_CONFIG },
+        mode: "inherent"
+      };
+      riskFilter = { query: "", status: "ALL", cell: null, riskId: null };
+      document.getElementById("rm-q").value = "";
+      document.getElementById("rm-cfg-err").textContent = "";
+      saveRiskState();
+      renderRiskMatrix();
+      announce(lang === "en" ? "Risk Matrix reset to baseline placeholders." : "Matriks Risiko direset ke baseline placeholder.");
+    });
+
+    function handleRiskConfigChange() {
+      const rm = I18N[lang].rm;
+      const errEl = document.getElementById("rm-cfg-err");
+      const lowMax = Number(document.getElementById("rm-thr-low").value);
+      const medMax = Number(document.getElementById("rm-thr-med").value);
+      const highMax = Number(document.getElementById("rm-thr-high").value);
+      const wL = Number(document.getElementById("rm-w-l").value);
+      const wI = Number(document.getElementById("rm-w-i").value);
+
+      if (!Number.isFinite(wL) || !Number.isFinite(wI) || wL < 0.5 || wL > 3.0 || wI < 0.5 || wI > 3.0) {
+        errEl.textContent = rm.cfgInvalidWeight;
+        return;
+      }
+      const nextMax = Math.round((5 * wL) * (5 * wI));
+      if (!Number.isFinite(lowMax) || !Number.isFinite(medMax) || !Number.isFinite(highMax) || lowMax < 1 || lowMax >= medMax || medMax >= highMax || highMax >= nextMax) {
+        errEl.textContent = rm.cfgInvalidOrder;
+        return;
+      }
+      errEl.textContent = "";
+      riskState.config = { lowMax, medMax, highMax, wL, wI };
+      saveRiskState();
+      renderRiskMatrix();
+    }
+
+    ["rm-thr-low", "rm-thr-med", "rm-thr-high", "rm-w-l", "rm-w-i"].forEach(id => {
+      document.getElementById(id).addEventListener("change", handleRiskConfigChange);
+      document.getElementById(id).addEventListener("input", handleRiskConfigChange);
+    });
+
+    document.getElementById("rm-cfg-reset").addEventListener("click", () => {
+      riskState.config = { ...DEFAULT_RISK_CONFIG };
+      document.getElementById("rm-cfg-err").textContent = "";
+      saveRiskState();
+      renderRiskMatrix();
+    });
+
+    document.getElementById("rm-q").addEventListener("input", (e) => {
+      riskFilter.query = e.target.value;
+      renderRiskMatrix();
+    });
+    document.getElementById("rm-status-filter").addEventListener("change", (e) => {
+      riskFilter.status = e.target.value;
+      renderRiskMatrix();
+    });
+
+    const rmToggleAddBtn = document.getElementById("rm-toggle-add");
+    const rmAddPanel = document.getElementById("rm-add-panel");
+    rmToggleAddBtn.addEventListener("click", () => {
+      const opening = rmAddPanel.hidden;
+      rmAddPanel.hidden = !opening;
+      rmToggleAddBtn.setAttribute("aria-expanded", String(opening));
+      if (opening) document.getElementById("rm-new-title").focus();
+    });
+    document.getElementById("rm-add-cancel").addEventListener("click", () => {
+      rmAddPanel.hidden = true;
+      rmToggleAddBtn.setAttribute("aria-expanded", "false");
+    });
+
+    document.getElementById("rm-add-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = document.getElementById("rm-new-title").value.trim();
+      if (!title) return;
+      const existingNums = riskState.risks
+        .map(r => /^R(\d+)$/.exec(r.id))
+        .filter(Boolean)
+        .map(m => Number(m[1]));
+      const nextNum = existingNums.length ? Math.max(...existingNums) + 1 : 1;
+      const newRisk = {
+        id: `R${nextNum}`,
+        theme: document.getElementById("rm-new-theme").value,
+        title,
+        title_en: title,
+        l: Number(document.getElementById("rm-new-l").value),
+        i: Number(document.getElementById("rm-new-i").value),
+        resL: Number(document.getElementById("rm-new-rl").value),
+        resI: Number(document.getElementById("rm-new-ri").value),
+        status: document.getElementById("rm-new-status").value,
+        owner: document.getElementById("rm-new-owner").value.trim() || "TBD",
+        evidence: document.getElementById("rm-new-ev").value.trim() || (lang === "en" ? "Added manually" : "Ditambahkan manual"),
+        evidence_en: document.getElementById("rm-new-ev").value.trim() || "Added manually",
+        mitigation: document.getElementById("rm-new-mit").value.trim() || "TBD",
+        mitigation_en: document.getElementById("rm-new-mit").value.trim() || "TBD",
+        isPlaceholder: false
+      };
+      riskState.risks.push(newRisk);
+      e.target.reset();
+      document.getElementById("rm-new-l").value = "3";
+      document.getElementById("rm-new-i").value = "3";
+      document.getElementById("rm-new-rl").value = "2";
+      document.getElementById("rm-new-ri").value = "2";
+      rmAddPanel.hidden = true;
+      rmToggleAddBtn.setAttribute("aria-expanded", "false");
+      saveRiskState();
+      renderRiskMatrix();
+      announce(`${newRisk.id} added.`);
+    });
+
+    document.getElementById("rm-export-csv").addEventListener("click", () => {
+      const cfg = riskState.config;
+      const headers = ["ID", "Theme", "Title", "Inherent_L", "Inherent_I", "Inherent_Score", "Inherent_Tier", "Target_Residual_L", "Target_Residual_I", "Residual_Score", "Residual_Tier", "Status", "Owner", "Evidence", "Mitigation", "IsPlaceholder"];
+      const csvCell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+      const csv = [headers.join(","), ...riskState.risks.map(r => {
+        const iS = calcRiskScore(r.l, r.i, cfg);
+        const rS = calcRiskScore(r.resL, r.resI, cfg);
+        return [
+          r.id, r.theme, lang === "en" ? (r.title_en || r.title) : r.title,
+          r.l, r.i, iS, getRiskTier(iS, cfg),
+          r.resL, r.resI, rS, getRiskTier(rS, cfg),
+          r.status, r.owner,
+          lang === "en" ? (r.evidence_en || r.evidence) : r.evidence,
+          lang === "en" ? (r.mitigation_en || r.mitigation) : r.mitigation,
+          r.isPlaceholder ? "Yes" : "No"
+        ].map(csvCell).join(",");
+      })].join("\n");
+      const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ielts_bc_risk_register.csv";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
+    document.getElementById("rm-export-json").addEventListener("click", () => {
+      const cfg = riskState.config;
+      const payloadOut = {
+        exportedAt: new Date().toISOString(),
+        config: cfg,
+        risks: riskState.risks.map(r => {
+          const inherentScore = calcRiskScore(r.l, r.i, cfg);
+          const residualScore = calcRiskScore(r.resL, r.resI, cfg);
+          return {
+            ...r,
+            inherentScore,
+            inherentTier: getRiskTier(inherentScore, cfg),
+            residualScore,
+            residualTier: getRiskTier(residualScore, cfg)
+          };
+        })
+      };
+      const blob = new Blob([JSON.stringify(payloadOut, null, 2)], { type: "application/json;charset=utf-8;" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "ielts_bc_risk_register.json";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+
     function renderAll() {
       renderStaticUI();
       renderKPIs();
@@ -1980,6 +3213,7 @@
       renderThemes();
       renderRCA();
       renderBoard();
+      renderRiskMatrix();
     }
 
     document.documentElement.lang = lang;
