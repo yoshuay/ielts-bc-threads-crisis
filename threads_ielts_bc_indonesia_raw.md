@@ -1,8 +1,8 @@
-# Data Mentah Meta Threads: IELTS British Council Indonesia (25 Oktober 2026 – 25 November 2026)
+# Data Mentah Meta Threads: IELTS British Council Indonesia (25 Oktober 2026 – 1 Desember 2026)
 
 - **Platform**: Meta Threads (`https://www.threads.com`)
-- **Periode Penelusuran**: 25 Oktober 2026 – 25 November 2026 (WIB / UTC+7)
-- **Waktu Pengambilan Data**: 25 November 2026
+- **Periode Penelusuran**: 25 Oktober 2026 – 1 Desember 2026 (WIB / UTC+7)
+- **Waktu Pengambilan Data**: 25 November 2026 (sweep awal) & 1 Desember 2026 ~12:55 WIB (pembaruan inkremental)
 - **Fokus**: Postingan dan balasan berbahasa Indonesia dari wilayah Indonesia terkait insiden, keluhan viral, kontroversi, kendala teknis, pembatalan/penjadwalan ulang tes, atau masalah skor/hasil/sertifikat IELTS British Council (BC) di Indonesia.
 
 ---
@@ -39,7 +39,7 @@ Penelusuran dilakukan pada tab **Top (Teratas)** dan **Recent (Terbaru)** menggu
 - **Handle/Username Penulis**: `@qhajarahmad`
 - **Tanggal Posting**: `Tuesday, November 24, 2026 at 8:05 AM` (tampilan: `1d`)
 - **Angka Interaksi**:
-  - Utas 1/2: `2.2K` likes | `548` replies | `214` reposts (`147K views`, `817` shares)
+  - Utas 1/2 (per 1 Des 2026): `2.3K` likes | `559` replies | `222` reposts (`151K views`, `867` shares, `13` quotes; sebelumnya 25 Nov: `2.2K` likes, `548` replies, `147K views`)
   - Utas 2/2: `63` likes | `1` reply | `5` reposts (`5` shares)
 - **Teks Postingan Verbatim (1/2)**:
 > Dengan menyesal, mulai hari ini, Selasa Kliwon, tanggal 24 November 2026, saya tidak akan merekomendasikan murid-murid saya untuk ambil tes IELTS di BC. Saya merasa ada pola yang aneh (dan merugikan peserta) dalam penilaian writing dan speaking sejak 3-4 bulan terakhir.
@@ -180,7 +180,7 @@ Penelusuran dilakukan pada tab **Top (Teratas)** dan **Recent (Terbaru)** menggu
 - **Handle/Username Penulis**: `@kholidiaalifahmei`
 - **Tanggal Posting**: `Monday, November 23, 2026 at 9:23 PM` (tampilan: `1d`)
 - **Angka Interaksi**:
-  - Utas 1/2: `614` likes | `122` replies | `37` reposts (`38.7K views`, `168` shares)
+  - Utas 1/2 (per 1 Des 2026): `616` likes | `122` replies | `38` reposts (`39.6K views`, `177` shares; sebelumnya 25 Nov: `614` likes, `38.7K views`)
   - Utas 2/2: `12` likes | `1` reply | `N/A` reposts (`3` shares)
 - **Teks Postingan Verbatim (1/2)**:
 > Sangat tidak merekomendasikan ambil tes di British Council. It’s only my opinion. Ini bisa gak sih minta hasil penilaian speaking sekaligus koreksian mereka secara detail? Mahal loh udah bayar gede in this economy.
@@ -509,3 +509,148 @@ Penelusuran dilakukan pada tab **Top (Teratas)** dan **Recent (Terbaru)** menggu
 - **Tanggal Posting**: `11/22/26` (`3d`, 22 November 2026)
 - **Catatan Konten Verbatim**:
 > British Council Indonesia sudah tidak menyelenggarakan IELTS di kertas sejak 21 Juni 2026.
+
+
+---
+
+## Pembaruan Inkremental (25 November 2026 Malam – 1 Desember 2026 ~12:55 WIB)
+
+### Cakupan Sweep Inkremental
+Penelusuran lanjutan dilakukan pada 1 Desember 2026 menggunakan filter Advanced Search (`lookback_min_unixtime=1795608000` [25 Nov 2026, 19:00 WIB]) pada tab **Top** dan **Recent** (`exact_match=true` & `false`) untuk kueri `ielts british council`, `British Council Indonesia`, `tes IELTS British Council`, `IELTS BC`, `#britishcouncil`, `#ielts`, `British Council`, `tes di BC`, dan `ielts idp bc`, serta pemeriksaan akun `@qhajarahmad`, `@kholidiaalifahmei`, `@thriveward`, `@phdwith.er`, `@fudreee`, `@going_to974`, `@ydharma`, dan `@britishcouncil`.
+
+### Balasan & Quote Baru pada Post 1 (`@qhajarahmad/post/DgGvBBek2vs`)
+1. **`@sarcenatanael`** | `Tuesday, December 1, 2026 at 8:59 AM` (`3h`) | URL: `https://www.threads.com/@sarcenatanael/post/DgY2wurk1vB`
+   > 29 November saya baru saja official di BC council. Saya mengalami hal yg sama. Saya sangat menyesal karena mendapat nilai speaking 4.5 Padahal kalau di lihat dari progrest test di kelas nilai saya 5.5 dan 6.
+
+2. **`@gerald_tann`** | `Thursday, November 26, 2026 at 6:35 AM` (`5d`) | URL: `https://www.threads.com/@gerald_tann/post/DgLuWaxD8uN` | Replies: `1`
+   > Sy lbh prefer nyaranin org tes di IALF
+   - **`@qhajarahmad`** (`2026-11-26 06:41`, `1` like): `Betul Pak, sdh teruji oleh zaman 😁`
+
+3. **`@hay_miin`** | `Wednesday, November 25, 2026 at 6:19 PM` (`5d`) | URL: `https://www.threads.com/@hay_miin/post/DgKaHZ9oHLR` | Replies: `1`
+   > speaking aku dpt 6.0 pdhal aku pernah kuliah overseas dan sempet magang sma kerja juga jujur agak kaget, kmrn dpt speaker india dgn aksen yg kental sampe harus minta ulangi pertanyaannya, pdhal selama kuliah di malay aku bisa memahami semua org yg pake bhs inggris walaupun dgn full aksen dan selama speaking ada bbrp stuktur pertanyaan yg ga sesuai juga suka di stop tiba"
+   - **`@qhajarahmad`** (`2026-11-25 18:50`): `wah examiner prindavan strikes again; banyak bgt yg pengalamannya kayak km kak dan 99% jeblok dan bikin trauma.`
+
+4. **`@devyanwarz`** | `Wednesday, November 25, 2026 at 6:11 PM` (`5d`) | URL: `https://www.threads.com/@devyanwarz/post/DgKZNT4kSWr` | Replies: `1`
+   > Aku ambil tes di BC krn yang ada di kotaku cuma itu, ga mikir gmn2 yg penting lolos minimal score utk daftar univ aja 🥲
+
+5. **`@meladewanto`** | `Wednesday, November 25, 2026 at 5:43 PM` (`5d`) | URL: `https://www.threads.com/@meladewanto/post/DgKV5IDIHiu` | Likes: `2`, Replies: `2`
+   > Oh ternyata yg ngerasa aneh bukan aku doang 😢
+   > Kirain emang akunya yang emg lg nggak bagus aja performancenya pas tes.
+   > Untungnya sih masih masuk batas bawah kampus yg aku incer 😢
+   - **`@qhajarahmad`** (`2026-11-25 18:52`): `syukurlah kalau msh bs dipakai skornya kak; banyak yg ga bs dipakai jadi harus retake one or all skills`
+
+6. **`@soundofwhatevrr`** | `Wednesday, November 25, 2026 at 5:35 PM` (`5d`) | URL: `https://www.threads.com/@soundofwhatevrr/post/DgKU_sOk-uZ` | Replies: `1`
+   > Wkwkwk nyesek banget, besok ini tgl 26 mau test di BC 🥹
+
+7. **`@ristiana.fita`** (Quote Post `1w`) | URL: `https://www.threads.com/@ristiana.fita/post/DgG0bksGfsa`
+   > Wahahaha soalnya makin susah buat writing, too specific buat tes akademik yang ga semua orang mendalami bidang yang disoalkan. Writing terjun dari 6.5 ke 5.5 😂 padahal aku latihan writing juga sebelum tes, dengan intensitas dan kualitas yang sama.
+
+8. **`@diastutiwm`** (Quote Post `6d`) | URL: `https://www.threads.com/@diastutiwm/post/DgHPyDpEV6e`
+   > pertengahan 2025 di BC dapet examiner kayaknya orang india deh. agak kaget kirain writing+speaking bakal dapet setidaknya 7 lah, taunya 6.5. hahaha tapi gapapa, next kalau butuh kita coba ke yang lain.
+
+---
+
+### Post 15 — Gelombang Keluhan Baru: Perbandingan Speaking 6.0 (Examiner India, 2024) vs 7.0 (Native, Okt 2026) di BC Bandung
+- **URL Postingan**: `https://www.threads.com/@darwin222496/post/DgWwzMNEnMl`
+- **Handle/Username Penulis**: `@darwin222496`
+- **Tanggal Posting**: `Sunday, November 29, 2026 at 10:29 PM` (tampilan: `23h`)
+- **Angka Interaksi (Utas 1/3)**: `33` likes | `24` replies | `0` reposts (`4.9K views`, `2` shares); Utas 2/3: `2` likes, `1` share; Utas 3/3: `1` like, `2` shares
+- **Teks Postingan Verbatim (Utas 1/3 – 3/3)**:
+  - **1/3**:
+    > Netizen yang budiman,
+    >
+    > Saya cuma mua cerita aja, terkait pengalaman saya test IELTS di BC Bandung.
+    >
+    > Tahun 2024 saya ambil test di sana dan dapat score untuk speaking 6. Saat itu saya kebagian orang India sebagai examiner nya. Jujur agak kaget karena dulu pernah test di IDP, tapi examiner nya beneran bule totok. Tapi kenapa kali ini India?
+    > Tapi saya terima aja lah nilai 6 itu meskipun merasa harusnya lebih dari itu karena ini bukan IELTS pertama kali saya dan sebelumnya dapat nilai di atas itu.
+  - **2/3**:
+    > Tahun ini, 2026
+    > Saya test IELTS lagi. Lagi-lagi di BC Bandung karena ada promo 500k off. Mayan banget buat saya.
+    > Akhirnya kali ini, saya dapat examiner untuk speaking orang bule totok. Beneran bule dan saya jawab seperti biasa.
+    > Fyi: untuk test ini saya gak belajar sama sekali, karena dadakan harus ada nilai IELTS segera. Cuma ngobrol sama temen sekali doang buat inget-inget urutan test speaking.
+    > Eh hasilnya malah dapat 7. Padahal gak belajar dan saya merasa jawabannya biasa aja.
+  - **3/3**:
+    > Kalau saya bandingkan performa saya dalam menjawab speaking test. Waktu test bareng orang India lebih totalitas, tapi entahlah kenapa dulu dikasih nilai 6.
+    > Adakah yang punya pengalaman sama?
+
+- **Balasan-Balasan Penting (Verbatim)**:
+  1. **`@thriveward`** | `Tuesday, December 1, 2026 at 12:42 AM` (`12h`) | URL: `https://www.threads.com/@thriveward/post/DgX94H-oyxg`
+     > Temenku ada bbrp yg dapet orang india dan nilainya emang dibawah ekspektasi… dan 2 lainnya bule nilainya malah lebih tinggi dari ekspektasi.. heran ternyata ini mempengaruhi, standar penilaian setiap orang beda2 ternyata
+  2. **`@yogaaditama_ava`** | `Monday, November 30, 2026 at 4:00 PM` (`20h`) | URL: `https://www.threads.com/@yogaaditama_ava/post/DgXCFplE86_` | Likes: `1` (lanjutan: `2` likes), Replies: `2`
+     > Semua org yg  tahu, kalau examinernya org india, pasti ngeluh nilainya dikit, ngajuin test ulang, terus dpet nilai lebih tinggi. Tapi bayar 1,5 juta wkwk
+     - **`@darwin222496`** (`17h`, `1` like):
+       > Nah persis nih kak, jadi pertanyaan orang I, juga loncat-loncat ganti topic dengan cepat. Misal bahas tempat tinggal ke bahasan lain yang gak saling nyambung.
+       > Logat orang I nya juga masih sangat kental.
+       > Jujur, udah siapin mental ketemu logat UK, Ausi atau scotland. Tapi ga pernah siapin mental ketemu orang I. Karena baru tahu kalau orang I, bisa jadi examiner.
+  3. **`@rkaportfolio`** | `Monday, November 30, 2026 at 3:45 PM` (`21h`) | URL: `https://www.threads.com/@rkaportfolio/post/DgXAXUUI_pD` | Likes: `3`, Replies: `1`
+     > Bude pakde India emg suka gitu kak, udh banyak masalah serupa 😭 gatau BC berbenah ga
+  4. **`@irma_darmawati_`** | `Monday, November 30, 2026 at 3:25 PM` (`21h`) | URL: `https://www.threads.com/@irma_darmawati_/post/DgW-HEhH7Ij` | Replies: `1`
+     > Saya ka.. hehe.. mirip2 juga pengalamannya..
+  5. **`@nadineee0909`** | `Nov 30, 2026` (`18h`) | Likes: `1`
+     > Aku kebetulan nggak pernah test ulang tp waktu mau ambil IELTS dibilangin papaku begini based on pengalaman beliau. Basically kayak siapin mental gitu kalau dapat examinernya orang I, hasilnya belum tentu yg sesuai kita prediksi. Luckily nggak kejadian di aku sih 🙈 (aku dapatnya bule)
+  6. **`@sinardunia._`** | `Nov 30, 2026` (`22h`) | Likes: `2`
+     > saya 2 minggu lalu di BC dan dapet orang india juga pak, alhamdulillah masih dapet 6.5 walaupun section 2 yg harusnya 2 menit saya paleng setengah aja hehe
+     - **`@phdwith.er`** (`22h`, `1` like): `Halo kak, boleh tau ini di BC mana? Apakah BC bandung juga?`
+  7. **`@fahmitau`** | `Monday, November 30, 2026 at 10:29 PM` (`14h`) | URL: `https://www.threads.com/@fahmitau/post/DgXurH_I0N4` | Shares: `1`
+     > Mungkin ini kaya kita yg bukan native english speaker trus ngeributin orang yg salah grammar atau pronunciation. Standarnya tinggi. Padahal buat native speaker, yg penting mereka bisa faham. Band 6 itu sebenernya masih gpp ada salah2,  selama ga mengganggu komunikasi. Jadi asal jawabnya lancar dan nyambung sama pertanyaan, bisa 6.5 atau 7.
+
+---
+
+### Post 16 — Pertanyaan Pengalaman Tes IELTS di BC UNP Padang
+- **URL Postingan**: `https://www.threads.com/@dtdelfyan/post/DgMhXv3Fu0C`
+- **Handle/Username Penulis**: `@dtdelfyan`
+- **Tanggal Posting**: `Tuesday, November 25, 2026 at 11:01 PM` (`4d`)
+- **Angka Interaksi**: `0` likes | `1` reply | `0` reposts (`568 views`)
+- **Teks Postingan Verbatim** (mengutip `@qhajarahmad`):
+  > Warga Padang/Sumbar ada yg recently tes IELTS di BC UNP? Apakah merasakan keanehan yg samaa?
+
+---
+
+### Post 17 — Pertimbangan Tes Ketiga di BC (Setelah IDP Pondok Indah & IALF Sudirman Park)
+- **URL Postingan**: `https://www.threads.com/@putra22dwi/post/DgZERq3Esrz`
+- **Handle/Username Penulis**: `@putra22dwi`
+- **Tanggal Posting**: `Monday, November 30, 2026 at 7:57 PM`
+- **Angka Interaksi**: `0` likes | `0` replies (`15 views`)
+- **Teks Postingan Verbatim**:
+  > Gaes,  minta insight kalian dong.. rencananya mau ambil ielts yg ketiga kalinyaaa.. pertama di idp pondok indah, kedua ialf sudirman park.. rencananya mau tes di BC,, menurut kalian bagaimana??
+
+---
+
+### Post 18 — Pertanyaan Kesulitan Mock Up Speaking English Premium BC
+- **URL Postingan**: `https://www.threads.com/@camer0610/post/DgWKTTAkwQ9`
+- **Handle/Username Penulis**: `@camer0610`
+- **Tanggal Posting**: `Sunday, November 29, 2026 at 4:52 PM` (`1d`)
+- **Angka Interaksi**: `0` likes | `0` replies (`280 views`)
+- **Teks Postingan Verbatim**:
+  > Adakah yang tes di BC dan udah coba mock up speaking di english premium apakah memang agak susah ya mencapai band score 6.5
+
+---
+
+### Post 19 — Diskusi Kecepatan Audio Listening & Layout Tampilan Real Test BC
+- **URL Postingan**: `https://www.threads.com/@yuniskameis/post/DgPFc41EhH0` & `https://www.threads.com/@jarumose/post/DgPJwK5GGBN`
+- **Tanggal Posting**: `Thursday, November 26, 2026 at 10:55 PM – 11:33 PM`
+- **Angka Interaksi**: `3` likes (`89 views` subthread)
+- **Teks Balasan Verbatim**:
+  - **`@yuniskameis`** (`Nov 26, 22:55`, `1` like):
+    > Aku kemarin take di bc. Soal reading lebih mirip kaya di egnovate, tp listening lebih mirip di web mrk. Listeningku turun bgt, krn ngga expect lebih mirip di web mrk yg lebih cepet ngomongnya.
+  - **`@jarumose`** (`Nov 26, 23:33`, `2` likes):
+    > kak kalo tes di BC, layout pas real test lebih mirip engnovate atau free mock test mereka ya? soalnya ngerasa beda bgt layout di engnovate dan yg free dari BC, yg free di BC berasa kecil dan tipis fontnya, jadi ga familiar
+
+---
+
+### Post 20 — Testimoni Positif Web Persiapan BC & Saran Pemilihan Test Center
+- **URL Postingan**: `https://www.threads.com/@ur.bloomwithus/post/DgUeR5uk5Vy`
+- **Handle/Username Penulis**: `@ur.bloomwithus`
+- **Tanggal Posting**: `Sunday, November 29, 2026 at 1:08 AM` (`1d`)
+- **Angka Interaksi**: `1` like (`22 views` subthread)
+- **Teks Balasan Verbatim**:
+  > Aku pake web british council kaa, kalo udah beli/booked tes di sana, kita bisa akses web belajar premium mereka. Aku kemarin merasa tingkat kesulitan tes aslinya 11 12 sama yang aku practice di web mereka
+  > ---
+  > Yang paling penting menurutku test center / penyedia tempat tes nya sih kaa. Coba cek di google review soal punctuality nya, apakah ada complain selama tes kaya distraksi dari pengawas apa ngga, staffnya ramah/helpful ga, dan fasilitasnya oke apa ngga. Karena kalo test centernya jelek, bakal ngaruh ke hasil.
+
+---
+
+### Post 21 — Catatan Kontekstual Tambahan (26 Nov – 1 Des 2026)
+- **`@_.sudarma`** (`https://www.threads.com/@_.sudarma/post/DgQO5TGHdga`, `3d`, `6` likes, `1` reply): Merekomendasikan akses *IELTS Advantage* gratis dari British Council apabila mendaftar tes jauh hari.
+- **`@fazastore0602`** (`https://www.threads.com/@fazastore0602/post/DgRxxtFkTl2`, `2d`, ditandai `AI content`, `1` like): Iklan jasa pembuatan sertifikat tidak resmi/palsu yang mencatut nama IELTS IDP & IELTS British Council (dicatat sebagai noise/risiko penyalahgunaan merek, tidak dimasukkan dalam sentimen peserta).
+- **`@annakatanugina`** (`https://www.threads.com/@annakatanugina/post/DgXYlnZDuP3`, `Nov 30`, non-Indonesia): Keluhan berbahasa Inggris (lokasi luar Indonesia) mengenai kehilangan bagian Listening oleh British Council yang berujung tes ulang penuh.
