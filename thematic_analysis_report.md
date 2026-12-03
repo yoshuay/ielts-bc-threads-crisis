@@ -1,9 +1,9 @@
-# Analisis Tematik & Visual: Isu IELTS British Council Indonesia di Meta Threads (25 Oktober – 1 Desember 2026)
+# Analisis Tematik & Visual: Isu IELTS British Council Indonesia di Meta Threads (25 Oktober – 3 Desember 2026)
 
 - **Sumber Data Mentah**: [threads_ielts_bc_indonesia_raw.md](file:///Users/apple/Desktop/IELTS_Threads_Crisis/threads_ielts_bc_indonesia_raw.md)
 - **Worksheet Terklasifikasi**: [ielts_bc_threads_severity_worksheet.xlsx](file:///Users/apple/Desktop/IELTS_Threads_Crisis/ielts_bc_threads_severity_worksheet.xlsx)
-- **Sampel Terkode**: **78 item** (gabungan postingan utama dan testimoni/balasan substantif; pembaruan awal 25 Nov + *sweep* inkremental hingga 1 Des 2026 ~12:55 WIB)
-- **Status Akun Resmi**: `@idbritishcouncil` tidak aktif/tidak ditemukan di Threads (`The link’s not working or the page is gone`), dan tidak terdapat akun resmi British Council Indonesia pada tab *Profiles* hingga pemeriksaan ulang 1 Des 2026.
+- **Sampel Terkode**: **89 item** (gabungan postingan utama dan testimoni/balasan substantif; sweep awal 25 Nov + pembaruan inkremental 1 Des & 3 Des 2026 ~05:36 WIB)
+- **Status Akun Resmi**: `@idbritishcouncil` tidak aktif/tidak ditemukan di Threads (`The link’s not working or the page is gone`), dan tidak terdapat akun resmi British Council Indonesia pada tab *Profiles* hingga pemeriksaan ulang **3 Des 2026**.
 
 ---
 
@@ -11,27 +11,27 @@
 
 ![Severity dan Konsentrasi Engagement](file:///Users/apple/Desktop/IELTS_Threads_Crisis/charts/01_severity_and_engagement.png)
 
-Dari total **78 item** yang diklasifikasikan pada periode 25 Oktober – 1 Desember 2026 (total terlapor **4.911 likes**, **1.038 replies**, dan **231.016 views**):
-- **Critical (`P0`) — 6 item (7,7%)**: Tetap menjadi episentrum visibilitas krisis dengan **3.155 likes**, **690 replies**, dan **190.683 views** terlapor. Dua utas pemicu utama terus tumbuh hingga 1 Des (`@qhajarahmad` naik ke **151K views / 2.3K likes / 559 replies / 222 reposts** dan `@kholidiaalifahmei` naik ke **39.6K views / 616 likes / 122 replies / 38 reposts**).
-- **High (`P1`) — 20 item (25,6%)**: Keluhan operasional dan penilaian tingkat lanjut (**677 likes**, **66 replies**, **6.000 views** terlapor), termasuk gelombang lanjutan akhir November–1 Des seperti `@darwin222496` (**4.9K views**, 33 likes, 24 replies), `@sarcenatanael` (1 Des, Speaking 4.5 usai tes 29 Nov), `@hay_miin`, `@ristiana.fita`, dan `@yogaaditama_ava`.
-- **Medium (`P2`) — 27 item (34,6%)**: Efek rambatan kecemasan peserta terdaftar, diskusi kecepatan audio Listening & font *mock test* (`@yuniskameis`, `@jarumose`), kekhawatiran lokal termasuk **BC UNP Padang** (`@dtdelfyan`), keluhan sekunder, serta promosi kompetitor (**299 likes**, **98 replies**, **17.493 views** terlapor).
-- **Low (`P3`) — 25 item (32,1%)**: Perbandingan netral antarpenyelenggara dan kontra-narasi positif (**780 likes**, **184 replies**, **16.840 views** terlapor), termasuk `@ur.bloomwithus`, `@_.sudarma`, `@sinardunia._`, `@nadineee0909`, serta analisis `@fahmitau`.
+Dari total **89 item** yang diklasifikasikan pada periode 25 Oktober – 3 Desember 2026 (total terlapor **4.980 likes**, **1.077 replies**, dan **236.627 views**):
+- **Critical (`P0`) — 6 item (6,7%)**: Tetap menjadi episentrum visibilitas krisis dengan **3.155 likes**, **691 replies**, dan **191.883 views** terlapor. Dua utas pemicu utama terus tumbuh hingga 3 Des (`@qhajarahmad` naik ke **152K views / 2.3K likes / 560 replies / 222 reposts** dan `@kholidiaalifahmei` naik ke **39.8K views / 616 likes / 122 replies / 38 reposts**).
+- **High (`P1`) — 22 item (24,7%)**: Keluhan operasional dan penilaian tingkat lanjut (**686 likes**, **72 replies**, **6.700 views** terlapor), termasuk `@darwin222496` (**5.6K views**, 34 likes, 26 replies + 1 quote), `@sarcenatanael`, `@moose.632338` (*"Skrg bc bnyk skandal"*), serta `@fightercatwoahh` (antrean penguji VC ~10 menit & peserta sebelumnya mengulang Speaking akibat error koneksi).
+- **Medium (`P2`) — 30 item (33,7%)**: Efek rambatan kecemasan calon pendaftar (`@riverofthearrow` **2.9K views / 42 likes / 22 replies**, `@dtdelfyan` soal BC UNP Padang `574 views`), keluhan kesulitan/audio *mock test* (`@x190122`, `@yuniskameis`, `@jarumose`), dan peringatan penilaian (`@nrsyhbana`: *"BC assessment-nya lagi ngaco"*) — total **343 likes**, **122 replies**, **20.527 views** terlapor.
+- **Low (`P3`) — 31 item (34,8%)**: Perbandingan netral antarpenyelenggara (`@ogudsaja`, `@neirahiwa`, `@lexica_id`, `@makarimaa` soal **BC UNDIP Semarang**, `@putra22dwi` `34 views`) dan kontra-narasi positif (`@acciofarhan`, `@pohonblueberry`, `@ur.bloomwithus`, `@_.sudarma`, `@sinardunia._`, `@nadineee0909`) — total **796 likes**, **192 replies**, **17.517 views** terlapor.
 
 ![Breakdown Kategori Isu Berdasarkan Severity](file:///Users/apple/Desktop/IELTS_Threads_Crisis/charts/02_category_stacked_severity.png)
 
 ---
 
-## 2. Kronologi Eskalasi Krisis (1 November – 1 Desember 2026)
+## 2. Kronologi Eskalasi Krisis (1 November – 3 Desember 2026)
 
-![Timeline Krisis 1 November - 1 Desember 2026](file:///Users/apple/Desktop/IELTS_Threads_Crisis/charts/03_crisis_timeline.png)
+![Timeline Krisis 1 November - 3 Desember 2026](file:///Users/apple/Desktop/IELTS_Threads_Crisis/charts/03_crisis_timeline.png)
 
-1. **Fase Baseline (1 – 22 November 2026)**: Percakapan bersifat sporadis dan berintensitas rendah-menengah (pertanyaan hasil H+1 `@avilaasidore`, kecemasan verifikasi sertifikat `@cassandra_renata`, rumor sertifikat `@jnfragns__`, diskusi perbandingan IDP vs BC `@eflenglishforlearners`, serta pengalaman positif `@anispahit` dan rekomendasi tempat tes Jakarta Selatan `@valenciafabiann`).
-2. **Fase Pemicu (23 November 2026)**: `@kholidiaalifahmei` (`21:23 WIB`) memicu gelombang testimoni keluhan *speaking* dan permintaan transparansi koreksi (**39.6K views**, **616 likes**, **122 replies** per 1 Des).
-3. **Fase Eskalasi Viral Gelombang 1 (24 – 25 November 2026)**: Pengajar IELTS `@qhajarahmad` (`24 Nov, 08:05 WIB`) mengumumkan berhenti merekomendasikan BC kepada murid-muridnya (**151K views**, **2.3K likes**, **559 replies** per 1 Des). Muncul puluhan testimoni balasan (`@ddokiii`, `@uswa_aftah`, `@ayuabece`, `@vanilllaaaes`, `@ydharma`, `@hay_miin`, `@meladewanto`, `@ristiana.fita`, `@diastutiwm`), postingan kecemasan pendaftar (`@thriveward`, `@fudreee`, `@phdwith.er`, `@going_to974`, `@dtdelfyan` soal BC UNP Padang), kontra-narasi positif (`@ieltswithvendy`, `@aghnia.anwar`, `@nianrapr`, `@englishwithrifa`), dan manuver promosi kompetitor IDP (`@englishstudio`).
-4. **Gelombang Lanjutan & Pembahasan Aksen/Kalibrasi Penguji (26 November – 1 Desember 2026)**:
-   - Diskusi teknis terkait kecepatan audio Listening & font tampilan tes (`@yuniskameis`, `@jarumose`) serta testimoni persiapan web premium BC (`@ur.bloomwithus`, `@_.sudarma`) pada 26–29 Nov.
-   - Utas baru `@darwin222496` (**29 Nov, 4.9K views, 33 likes, 24 replies**) memicu diskusi luas pada 30 Nov–1 Des mengenai kontras skor sesama **BC Bandung** antara penguji India (2024: Speaking 6.0) dan penguji *native* (Okt 2026: Speaking 7.0), yang direspons oleh testimoni pendukung (`@thriveward`, `@yogaaditama_ava`, `@rkaportfolio`, `@irma_darmawati_`) maupun kontra-narasi/penjelasan netral (`@sinardunia._`, `@nadineee0909`, `@fahmitau`).
-   - Pada **1 Des 2026 (08:59 WIB)**, peserta baru `@sarcenatanael` melaporkan menerima Speaking 4.5 dari tes resmi 29 Nov di BC meski *progress test* kelas berada di 5.5–6.0.
+1. **Fase Baseline (1 – 22 November 2026)**: Percakapan sporadis intensitas rendah-menengah (hasil H+1 `@avilaasidore`, verifikasi sertifikat `@cassandra_renata`, rumor TikTok `@jnfragns__`, perbandingan `@eflenglishforlearners`, serta testimoni positif `@anispahit`).
+2. **Fase Pemicu (23 November 2026)**: `@kholidiaalifahmei` (`21:23 WIB`) memicu gelombang keluhan *speaking* dan transparansi koreksi (**39.8K views**, **616 likes**, **122 replies** per 3 Des).
+3. **Fase Eskalasi Viral Gelombang 1 (24 – 25 November 2026)**: `@qhajarahmad` (`24 Nov, 08:05 WIB`) mengumumkan berhenti merekomendasikan BC kepada muridnya (**152K views**, **2.3K likes**, **560 replies** per 3 Des), memicu puluhan balasan testimoni, kecemasan pendaftar (`@fudreee`, `@phdwith.er`, `@dtdelfyan`), dan promosi IDP (`@englishstudio`).
+4. **Gelombang Lanjutan: Aksen/Kalibrasi Penguji (26 November – 1 Desember 2026)**: Utas `@darwin222496` (29 Nov, kini **5.6K views**) membandingkan penguji India vs *native* di BC Bandung, memicu gelombang balasan 30 Nov–1 Des (`@thriveward`, `@yogaaditama_ava`, `@rkaportfolio`, `@irma_darmawati_`) dan laporan `@sarcenatanael` (1 Des, Speaking 4.5).
+5. **Rambatan Pengambilan Keputusan Calon Peserta (1 – 3 Desember 2026)**:
+   - Meskipun tidak muncul utas keluhan viral tunggal baru menyaingi Gelombang 1, narasi krisis aktif memengaruhi utas perbandingan calon peserta: `@riverofthearrow/post/DgaAoH3kkd6` (**1 Des malam, 2.9K views, 42 likes, 22 replies**) langsung dibanjiri peringatan reputasi (*"BC assessment-nya lagi ngaco"*, *"Skrg bc bnyk skandal"*, *quote* ulang dari `@darwin222496`) serta laporan gangguan *Speaking video conference* (`@fightercatwoahh`), diimbangi pembelaan materi belajar BC (`@acciofarhan`, `@neirahiwa`, `@pohonblueberry`).
+   - Diskusi lain pada 2 Des mencakup prosedur/biaya EOR Rp1,7 jt (`@ogudsaja`), kesulitan *mock test* BC Part 4 (`@x190122`), ketiadaan promo Desember IDP/BC di tengah permintaan WHV/LPDP 2027 (`@lexica_id`), serta info alur booking BC UNDIP Semarang (`@makarimaa`).
 
 ---
 
@@ -39,53 +39,45 @@ Dari total **78 item** yang diklasifikasikan pada periode 25 Oktober – 1 Desem
 
 ![Profil Tema dan Sentimen](file:///Users/apple/Desktop/IELTS_Threads_Crisis/charts/04_themes_and_sentiment.png)
 
-Secara keseluruhan sentimen pada **78 item** terbagi menjadi **Negative: 41 (52,6%)**, **Positive / Counter-Narrative: 16 (20,5%)**, **Anxious / Mixed: 11 (14,1%)**, dan **Neutral / Info: 10 (12,8%)**.
+Secara keseluruhan sentimen pada **89 item** terbagi menjadi **Negative: 44 (49,4%)**, **Positive / Counter-Narrative: 18 (20,2%)**, **Neutral / Info: 14 (15,7%)**, dan **Anxious / Mixed: 13 (14,6%)**.
 
 ### Tema 1 (T1): Opasitas Penilaian, Dugaan Bias, & Pembalikan Skor EOR
-- **Cakupan**: **24 item** | **3.786 likes** | **196.900 views** terlapor.
+- **Cakupan**: **26 item** | **3.794 likes** | **198.800 views** terlapor.
 - **Pola Utama**:
-  - Ketimpangan mencolok antara skor reseptif (Listening/Reading 7,5–9,0) atau hasil *progress/mock test* dengan skor produktif (Speaking/Writing 4,5–6,5) — dialami/dilaporkan oleh `@qhajarahmad`, `@kholidiaalifahmei`, `@sarcenatanael`, `@hay_miin`, `@meladewanto`, `@ristiana.fita`, `@xabrown`, `@n.qurrotuainii`, `@yola_dr`, `@cesilka2`, dan `@peni.mustikawati`.
-  - Kontras skor berdasarkan latar penguji (*native* vs non-*native*/India) di pusat tes yang sama: `@darwin222496` membandingkan langsung **BC Bandung** (2024 dengan penguji India = Speaking 6.0 vs Okt 2026 dengan penguji *native* tanpa persiapan = Speaking 7.0), diperkuat oleh `@thriveward`, `@yogaaditama_ava`, `@diastutiwm`, dan `@irma_darmawati_`.
-  - Bukti pembalikan skor setelah *Enquiry on Results* (EOR) / *remark* berbayar: `@ddokiii` (Writing 6,0 → 6,5 setelah bayar Rp2 juta, uang kembali) dan `@uusmayantivivi` (Speaking +1,0 dan Writing +0,5 setelah bayar ~Rp1,8 juta), serta persepsi `@yogaaditama_ava` tentang pola *retake* berbayar Rp1,5 juta.
-  - Kontras geografis & penyedia alternatif: `@annecy_la_fleur` menyebut BC di Copenhagen aman, sementara sejumlah pengajar (`@rennyanggraini`, `@gustirapahlevi`, `@gerald_tann`) mengarahkan peserta ke IDP atau IALF.
+  - Ketimpangan skor produktif vs reseptif (`@qhajarahmad`, `@kholidiaalifahmei`, `@sarcenatanael`, `@hay_miin`, `@ristiana.fita`, `@xabrown`, `@yola_dr`) serta bukti pembalikan EOR berbayar (`@ddokiii` Rp2 jt, `@uusmayantivivi` ~Rp1,8 jt).
+  - Kontras kalibrasi/aksen penguji (`@darwin222496` di BC Bandung: penguji India 6.0 vs *native* 7.0; `@thriveward`, `@yogaaditama_ava`) dan rambatan persepsi publik hingga 1–2 Des (`@moose.632338`: *"Skrg bc bnyk skandal"*; `@nrsyhbana`: *"BC assessment-nya lagi ngaco"*).
 
 ### Tema 2 (T2): Kerapuhan Format *Speaking Online* & Penalti Pengulangan Tes
-- **Cakupan**: **7 item** | **111 likes** | **83 views** terlapor.
+- **Cakupan**: **8 item** | **114 likes** | **83 views** terlapor.
 - **Pola Utama**:
-  - Gangguan koneksi/Zoom *lagging* di tengah ujian memaksa penundaan, pergantian penguji mendadak, atau pengulangan sesi hingga dua kali (`@anggilani` terputus di 70%, `@ayuabece` ditunda lalu diganti penguji, `@safirayusinta` tertunda ~2 jam, `@dreamingdreamy_` dikejar petugas untuk mengulang karena skor sesi 1 gagal terekap, `@travelmom.id` mengalami *lag* namun takut komplain).
-  - Eskalasi paling berat dialami teman `@uswa_aftah` yang diminta mengulang **seluruh skill** (*all skills*) akibat rekaman *speaking* bermasalah.
-  - Muncul friksi pembelaan diri peserta saat gangguan jaringan terjadi (`@odilapaskaa` sempat dituduh mengada-ada sebelum terbukti sinyal petugas bermasalah).
+  - Zoom *lagging*/putus di tengah sesi dan gagal rekap skor (`@anggilani` 70%, `@ayuabece`, `@safirayusinta`, `@dreamingdreamy_`, `@travelmom.id`), serta kasus ekstrem *retake all skills* (`@uswa_aftah`).
+  - Laporan terbaru (`@fightercatwoahh`, 1 Des) mengonfirmasi pola serupa masih berlangsung: menunggu penguji *video conference* ~10 menit dan peserta sebelumnya mengalami *error* koneksi tengah tes sehingga langsung diminta mengulang Speaking saat itu juga.
 
 ### Tema 3 (T3): Infrastruktur Ruang Tes, Audio, Aksen/Sikap Penguji, & Staf
-- **Cakupan**: **9 item** | **74 likes** | **3.689 views** terlapor.
+- **Cakupan**: **10 item** | **74 likes** | **3.817 views** terlapor.
 - **Pola Utama**:
-  - **Perangkat keras, audio, & tampilan**: Layar monitor gelap dengan kontras tak bisa diatur (`@vanilllaaaes`), *headset* bocor saat Listening (`@nadyameriza`), volume *speaking* terlalu kecil (`@vanilllaaaes`), ruang tanpa sekat di UPT Bahasa Unimed (`@impiecka`), serta keluhan kecepatan audio Listening tes asli vs Engnovate (`@yuniskameis`) dan font kecil/tipis pada *mock test* BC (`@jarumose`).
-  - **Kesenjangan informasi aturan**: Aturan wajib memakai *headset* saat *speaking online* dikeluhkan tidak diinformasikan di awal (`@dawnworldsz`).
-  - **Sikap staf & kejelasan aksen penguji**: Keluhan sikap petugas yang dinilai tidak sopan (`@vanilllaaaes`), penguji ketus (`@nurkhalifahsaid`), serta keluhan berulang terhadap kejelasan aksen atau gaya interupsi mendadak sebagian penguji asal India (`@ayuabece`, `@iniellena`, `@hay_miin`, `@rkaportfolio`, `@darwin222496`).
+  - Layar gelap terkunci & sikap staf (`@vanilllaaaes`), *headset* bocor (`@nadyameriza`), ruang tanpa sekat Unimed (`@impiecka`), wajib *headset* tanpa info awal (`@dawnworldsz`), serta keluhan kejelasan aksen/sikap penguji (`@nurkhalifahsaid`, `@rkaportfolio`, `@iniellena`).
+  - Ketidakcocokan pengalaman *mock/practice* vs tes asli (`@yuniskameis` soal kecepatan audio Listening, `@jarumose` font tipis/kecil, serta `@x190122` pada 2 Des soal tingkat kesulitan mock Part 4 dibanding Cambridge).
 
 ### Tema 4 (T4): Keterlambatan Hasil & Friksi Verifikasi Sertifikat
 - **Cakupan**: **4 item** | **7 likes** | **2.074 views** terlapor.
-- **Pola Utama**:
-  - Ekspektasi rilis hasil *computer-based* H+1 memicu kecemasan saat hasil belum terbit (`@avilaasidore` pada 1 Nov; dijawab bervariasi H+1 hingga H+2).
-  - Kasus konkret keterlambatan berkepanjangan: `@ydharma` melaporkan anak ujian 14 Nov 2026 belum menerima hasil hingga 24 Nov sementara peserta lain sudah keluar.
-  - Friksi administratif dan rumor eksternal: `@cassandra_renata` cemas status *"has not been verified yet"* di aplikasi beasiswa; `@jnfragns__` khawatir sertifikat tidak terbit setelah pembayaran akibat rumor TikTok.
+- **Pola Utama**: Keterlambatan hasil cohort 14 Nov (`@ydharma`), pertanyaan rilis H+1 (`@avilaasidore`), status portal beasiswa (`@cassandra_renata`), dan kecemasan rumor TikTok (`@jnfragns__`).
 
 ### Tema 5 (T5): Penularan Kecemasan (*Viral Contagion*) & Manuver Kompetitor
-- **Cakupan**: **9 item** | **153 likes** | **11.430 views** terlapor.
+- **Cakupan**: **10 item** | **195 likes** | **14.336 views** terlapor.
 - **Pola Utama**:
-  - Krisis pada 23–25 Nov langsung memengaruhi peserta yang sudah memesan jadwal maupun calon pendaftar (`@thriveward`, `@fudreee`, `@phdwith.er`, `@going_to974`, `@soundofwhatevrr`, `@devyanwarz`, dan `@dtdelfyan` yang menanyakan kondisi **BC UNP Padang**), memunculkan rasa *insecure*, *overthinking*, dan keterpaksaan memilih BC karena ketiadaan opsi lain di kota asal.
-  - Konten boikot direproduksi ulang (`@scholarpath.id1`), sementara mitra resmi IDP (`@englishstudio`) merespons cepat pada pagi 25 Nov 2026 untuk memposisikan IDP sebagai alternatif.
+  - Gelombang awal kecemasan peserta (`@thriveward`, `@fudreee`, `@phdwith.er`, `@going_to974`, `@soundofwhatevrr`, `@devyanwarz`, `@dtdelfyan` soal BC UNP Padang) berlanjut ke fase pertimbangan calon pendaftar baru pada 1–2 Des (`@riverofthearrow` menyimpulkan *"testimoni org2 yg ambil di BC baru2 ini gak enak"*).
+  - Kompetitor dan alternatif terus menguat di komentar (`@englishstudio` untuk IDP, `@gerald_tann` untuk IALF/LanguageCert).
 
 ### Tema 6 (T6): Kontra-Narasi Positif, Spesifisitas Lokasi, & Perbandingan Netral
-- **Cakupan**: **25 item** | **780 likes** | **16.840 views** terlapor.
+- **Cakupan**: **31 item** | **796 likes** | **17.517 views** terlapor.
 - **Pola Utama**:
-  - Pengalaman positif menunjukkan isu tidak seragam di seluruh lokasi/sesi: testimoni kepuasan muncul untuk **Office 8 Senopati** (`@cherrieeees__`), **Menara Cyber 2 Kuningan** dan **Pondok Indah** (`@whatiamdoughinghere`), **BC UI** (`@ridloaulia`), **BC Bandung** (`@aruuudb`), serta **BC Jogja / Cilacs UII** (`@aghnia.anwar`, `@englishwithrifa`, `@i_m_k_y_o`), plus kontra-testimoni terbaru (`@sinardunia._` tetap meraih 6.5 dengan penguji India; `@nadineee0909` lancar bersama penguji *native*).
-  - Apresiasi fitur persiapan: `@ur.bloomwithus` memuji web belajar premium BC (*11/12* dengan tes asli) dan menyarankan cek Google Review lokasi tes sebelum memesan; `@_.sudarma` merekomendasikan akses gratis *IELTS Advantage*.
-  - Perspektif netral & edukatif: `@fahmitau` menjelaskan perbedaan toleransi *grammar* antara penutur non-*native* dan *native* pada Band 6.5–7, sementara pengajar (`@ieltswithvendy`, `@nianrapr`, `@sirkhalifatullah`) menekankan standar pelatihan penguji resmi; diskusi perbandingan penyelenggara (`@putra22dwi`, `@camer0610`) tetap aktif hingga 30 Nov.
+  - Pujian terhadap lokasi spesifik (**Office 8 Senopati**, **Cyber 2 Kuningan**, **Pondok Indah**, **UI**, **BC Bandung**, **BC Jogja / Cilacs UII**) serta informasi alur booking **BC UNDIP Semarang** (`@makarimaa`).
+  - Keunggulan platform persiapan BC (GEL IELTS / live sessions / fleksibilitas latihan Writing) mendapat apresiasi berulang dari `@acciofarhan`, `@neirahiwa`, `@ur.bloomwithus`, dan `@_.sudarma`, sementara `@pohonblueberry`, `@ogudsaja`, dan `@fahmitau` memberikan perspektif prosedural (EOR Rp1,7 jt, OSR ~Rp2–2,15 jt) dan penyeimbang netral.
 
 ---
 
 ## 4. Implikasi & Prioritas Tindak Lanjut
-1. **Audit Operasional Berbasis Cabang & Moda (*Immediate*)**: Memeriksa log kualitas jaringan *Zoom/online speaking* dan rekaman sesi yang gagal terekam (terutama laporan di **Jogja**, **Bandung**, dan **Jakarta/Salemba**), menindaklanjuti pertanyaan seputar **BC UNP Padang**, serta menuntaskan hasil tes **14 November 2026** yang belum rilis.
-2. **Audit Kalibrasi Penguji & Transparansi EOR (*Short-Term*)**: Mengaudit data EOR serta konsistensi penilaian antar-penguji (khususnya isu aksen & persepsi disparitas penguji *native* vs non-*native*) serta memperjelas mekanisme *remark*/ulang modul tanpa mengulang *all skills*.
-3. **Standarisasi Perangkat, Audio, & Komunikasi Resmi (*Operational + Trust*)**: Mengaudit kalibrasi layar, *headset* anti-bocor, dan penyelarasan ekspektasi kecepatan audio/font pra-tes (`IELTS Ready/English Premium`), serta menyediakan klarifikasi resmi publik di kanal British Council Indonesia (Instagram/web/email peserta) untuk menutup kekosongan informasi.
+1. **Audit Operasional & Redundansi *Speaking VC* (*Immediate*)**: Menindaklanjuti keluhan antrean/gangguan koneksi *video conference* yang masih disaksikan hingga 1 Des (`@fightercatwoahh`), mengevaluasi cabang Jogja/Bandung/Salemba/Unimed + pemantauan BC UNP Padang & UNDIP, serta memastikan kebijakan *Single-Skill Technical Remediation*.
+2. **Audit Kalibrasi & Transparansi EOR/OSR (*Short-Term*)**: Mengaudit data EOR dan konsistensi penguji jarak jauh guna meredam narasi *assessment* bermasalah yang kini langsung muncul saat calon pendaftar bertanya membandingkan BC vs IDP.
+3. **Penyelarasan Ekspektasi Mock & Kehadiran Resmi Publik (*Trust*)**: Menyampaikan klarifikasi resmi di kanal aktif British Council Indonesia mengenai SLA hasil, verifikasi TRF, biaya/batas waktu EOR & OSR, serta panduan perbandingan kesulitan *IELTS Ready / GEL IELTS mock* terhadap tes resmi.

@@ -1,8 +1,8 @@
-# Data Mentah Meta Threads: IELTS British Council Indonesia (25 Oktober 2026 – 1 Desember 2026)
+# Data Mentah Meta Threads: IELTS British Council Indonesia (25 Oktober 2026 – 3 Desember 2026)
 
 - **Platform**: Meta Threads (`https://www.threads.com`)
-- **Periode Penelusuran**: 25 Oktober 2026 – 1 Desember 2026 (WIB / UTC+7)
-- **Waktu Pengambilan Data**: 25 November 2026 (sweep awal) & 1 Desember 2026 ~12:55 WIB (pembaruan inkremental)
+- **Periode Penelusuran**: 25 Oktober 2026 – 3 Desember 2026 (WIB / UTC+7)
+- **Waktu Pengambilan Data**: 25 November 2026 (sweep awal), 1 Desember 2026 ~12:55 WIB, & 3 Desember 2026 ~05:36 WIB (pembaruan inkremental)
 - **Fokus**: Postingan dan balasan berbahasa Indonesia dari wilayah Indonesia terkait insiden, keluhan viral, kontroversi, kendala teknis, pembatalan/penjadwalan ulang tes, atau masalah skor/hasil/sertifikat IELTS British Council (BC) di Indonesia.
 
 ---
@@ -654,3 +654,105 @@ Penelusuran lanjutan dilakukan pada 1 Desember 2026 menggunakan filter Advanced 
 - **`@_.sudarma`** (`https://www.threads.com/@_.sudarma/post/DgQO5TGHdga`, `3d`, `6` likes, `1` reply): Merekomendasikan akses *IELTS Advantage* gratis dari British Council apabila mendaftar tes jauh hari.
 - **`@fazastore0602`** (`https://www.threads.com/@fazastore0602/post/DgRxxtFkTl2`, `2d`, ditandai `AI content`, `1` like): Iklan jasa pembuatan sertifikat tidak resmi/palsu yang mencatut nama IELTS IDP & IELTS British Council (dicatat sebagai noise/risiko penyalahgunaan merek, tidak dimasukkan dalam sentimen peserta).
 - **`@annakatanugina`** (`https://www.threads.com/@annakatanugina/post/DgXYlnZDuP3`, `Nov 30`, non-Indonesia): Keluhan berbahasa Inggris (lokasi luar Indonesia) mengenai kehilangan bagian Listening oleh British Council yang berujung tes ulang penuh.
+
+
+---
+
+## Pembaruan Inkremental (1 Desember 2026 Siang – 3 Desember 2026 ~05:36 WIB)
+
+### Cakupan Sweep Inkremental
+Penelusuran lanjutan dilakukan pada **3 Desember 2026 (~05:36 WIB)** menggunakan filter Advanced Search (`lookback_min_unixtime=1796097600` [1 Des 2026, ~11:00 WIB]) pada tab **Top** dan **Recent** (`exact_match=true` & `false`) untuk kueri `ielts british council`, `British Council Indonesia`, `tes IELTS British Council`, `IELTS BC`, `#britishcouncil`, `#ielts`, `British Council`, `tes di BC`, dan `ielts idp bc`, serta pemeriksaan profil `@idbritishcouncil`, `@britishcouncil`, `@qhajarahmad`, `@kholidiaalifahmei`, `@darwin222496`, `@sarcenatanael`, `@dtdelfyan`, dan `@putra22dwi`.
+
+### Pembaruan Metrik & Aktivitas Baru pada Utas Kunci
+1. **`@qhajarahmad/post/DgGvBBek2vs`**: Naik ke **`152K views`** (dari 151K), **`2.3K likes`**, **`560 replies`** (dari 559), **`222 reposts`**, **`869 shares`** (dari 867), `13 quotes`. Belum ada balasan baru setelah `@sarcenatanael` (`1 Des, 08:59 WIB`).
+2. **`@kholidiaalifahmei/post/DgFllUkkYJt`**: Naik ke **`39.8K views`** (dari 39.6K), `616 likes`, `122 replies`, `38 reposts`, `177 shares`.
+3. **`@darwin222496/post/DgWwzMNEnMl`**: Naik ke **`5.6K views`** (dari 4.9K), **`34 likes`** (dari 33), **`26 replies`** (dari 24), `1 repost`, `2 shares`, `1 quote`.
+   - **Balasan baru**:
+     - **`@ogudsaja`** (`Dec 1, 2026, 13:03 WIB`, `1` like, `2` replies, URL: `https://www.threads.com/@ogudsaja/post/DgZSrbHj9FR`):
+       > Itu bisa mengajukan Enquiry On Results/banding nilai, dengan membayar sekitar 1.700.000, hasil rekaman test akan dikirim ke Australia utk dinilai ulang. Apabila hasil jadi naik, uang 1.700.000 dikembalikan. Untuk EOR ada batas waktunya setelah test .
+     - **`@darwin222496`** (`Dec 1, 2026, 13:39 WIB`, URL: `https://www.threads.com/@darwin222496/post/DgZWzDuEhkk`):
+       > Betul kak, makasih untuk infonya. Tapi dulu aku mutusin nerima aja, tapi jadi learning untuk ke depannya. Makasih ya kak
+   - **Quote post**: `@darwin222496/post/DgaYoRSEsHi` (`Dec 1, 2026, 23:14 WIB`, `256 views`) menautkan kembali utas Bandung tersebut ke utas pertanyaan `@riverofthearrow`.
+4. **`@dtdelfyan/post/DgMhXv3Fu0C`**: `574 views` (dari 568), `0` likes, `1` reply.
+5. **`@putra22dwi/post/DgZERq3Esrz`**: `34 views` (dari 15), `0` likes, `0` replies.
+6. **`@sarcenatanael/post/DgY2wurk1vB`**: `16 views`, `0` likes, `0` replies.
+7. **`@idbritishcouncil` & `@britishcouncil`**: `@idbritishcouncil` masih mengembalikan halaman tidak ditemukan, dan tidak terdapat profil/tanggapan resmi British Council Indonesia hingga `3 Des 2026`.
+
+---
+
+### Post 22 — Utas Pertanyaan BC vs IDP Memicu Peringatan Skandal Penilaian & Gangguan Zoom Speaking
+- **URL Postingan**: `https://www.threads.com/@riverofthearrow/post/DgaAoH3kkd6`
+- **Handle/Username Penulis**: `@riverofthearrow`
+- **Tanggal Posting**: `Dec 1, 2026, 19:45 WIB` (`1d`)
+- **Angka Interaksi**: `42` likes | `22` replies | `2` reposts | `6` shares (`2.9K views`)
+- **Teks Postingan Verbatim**:
+  > Guys aku punya beberapa pertanyaan tentang IELTS
+  >
+  > 1. Aku liat2 klo di BC dapet materi belajar sampe hari H, kalo di IDP juga kah?
+  > 2. Kalo ambil test di BC apakah ada one skill retake seperti IDP?
+  > 3. Ada yg pernah ambil one skill retake? Harganya brp ya? Worth it kah?
+  > 4. Better ambil test di BC atau IDP?
+  >
+  > Thank youu 🙏
+
+- **Balasan-Balasan Penting (Verbatim)**:
+  1. **`@nrsyhbana`** (`Dec 1, 2026`, `2` likes, `1` reply):
+     > 1. Dapet juga
+     > 2. Ada
+     > 3. Bukan aku. Harganya sih katanya udah mendekati harga test baru. Worth it atau nggak, cek institusi yang kakak mau apply, nerima OSR atau nggak.
+     > 4. BC speaking pasti pake Zoom, IDP ada chance online tapi kayaknya banyak yang physical test. Sesuaikan aja sama jarak dari tempat tinggal dan fasilitas tempat test. Ada yang bilang BC assessment-nya lagi ngaco.
+     - **`@riverofthearrow`** (`Dec 2, 2026`): `Thank you kak infonya, iya ya kak testimoni org2 yg ambil di BC baru2 ini gak enak 🥲`
+  2. **`@moose.632338`** (`Dec 1, 2026`, `5` likes, `3` replies, `2` reposts):
+     > Ambil idp. Skrg bc bnyk skandal. Idp jg dpt akses buat belajar materi kok. Untuk retake ga di sarankan krn harga nya hampir sama kyk full test. 2.1 jt. Mgkn skrg naik lagi.
+  3. **`@fightercatwoahh`** (`Dec 1, 2026`, `3` likes, `1` reply):
+     > 1. Materi di BC buat listening / reading jauh lebih susah dari actual test kak, better mengacu Cambridge aja, kalo writing enak karena tipe soalnya mau gimana bisa milih buat latihan.
+     > 2. Ada one skill retake, cuma udah lupa berapanya ehehe
+     > minusnya di BC speakingnya pakai video conference dan waktu aku nunggu examinernya sekitar 10menitan, yg test sebelum aku juga ditengah jalan error koneksinya jadi harus ngulang speaking lagi (langsung di saat itu juga, cuma kalo aku kayanya panik duluan)
+  4. **`@neirahiwa`** (`Dec 2, 2026, 15:03 WIB`, `1` like, `1` reply, URL: `https://www.threads.com/@neirahiwa/post/DgcFNdRoFbp`):
+     > 1. Ada, cuma UInya busuk banget sebel enakan vendornya BC pake gelielts 🤣
+     > 2. Ada. Mreka beda test center doank, systemnya mah sama aja kan under Cambridge.
+     > 3. Ga perna ambil, sekitar 2 jutaan, worth nggaknya tergantung. Ada yg syaratnya kudu full retake jd malah tida worth kan 😅
+     > 4. Mana aja oke. Both ada aja dramanya klo bahas drama. Speaking di BC pake video conference, IDP klo di jabodetabek masi sama manusia lsg, tp di luar jabodetabek kebanyakan via online. Good luck!
+  5. **`@acciofarhan`** (`Dec 1, 2026`, `2` likes):
+     > 1. Idp ada tapi ga kaya bc, idp ada remaining waktunya buat akses materi ieltsnya. Kalo bc lengkap ada live sessionnya juga plus latihan2 soalnya yg dibikin menurutku lbh susah drpd real test.
+     > 2. Ada one skill retake
+     > 3. Menurut aku worth it buat up nilai overall juga tapi diliat lg uni yg km tuju nerima one skill retake ga?
+     > 4. Kamu nyaman speakingnya langsung apa online? Kalo langsung ya idp kalo online bc
+  6. **`@pohonblueberry`** (`Dec 2, 2026, 08:40 WIB`, `2` likes, URL: `https://www.threads.com/@pohonblueberry/post/DgbZZJ9GGHG`):
+     > 1. Aku gatau karena gapernah ambil IDP
+     > 2. Ada one skill retake, tapi tergantung test centernya juga menyediakan atau tidak
+     > 3. Tahun lalu temanku ambil one skill retake kalau gak salah 2.150k. Dia official full di Desember 2025, retake speaking di Januari 2026.
+     > 4. Sama aja wkwkwk. Ambil yang lokasi, akses dan fasilitasnya paling nyaman buat kamu. Baik BC dan IDP menurutku sama aja, tergantung kesiapan.
+
+---
+
+### Post 23 — Pertanyaan Tingkat Kesulitan Mock Test BC vs Cambridge (Khususnya Part 4)
+- **URL Postingan**: `https://www.threads.com/@x190122/post/Dgc_yBUmCYt` (2/2: `https://www.threads.com/@x190122/post/DgdBTh4mKlo`)
+- **Handle/Username Penulis**: `@x190122`
+- **Tanggal Posting**: `Dec 2, 2026, 23:35 WIB` (`6h`)
+- **Angka Interaksi**: `0` likes | `1` reply | `0` reposts (`128 views`)
+- **Teks Postingan Verbatim**:
+  > siapa yang pernah ambil test ielts BC gais? mock di bc buat practice itu pas real test mirip gitu atau lebih ke cambridge ya ko aku ngerasa mock BC susah banget ya lbh susah dari cambridge especially part 4 nya😭😭😭
+  > ---
+  > apakah ada yg mau spilll yg udah test di bc
+
+---
+
+### Post 24 — Pengamatan Belum Adanya Promo Desember IDP & British Council Saat High Demand WHV/LPDP
+- **URL Postingan**: `https://www.threads.com/@lexica_id/post/DgbiFz-I4pW`
+- **Handle/Username Penulis**: `@lexica_id`
+- **Tanggal Posting**: `Dec 2, 2026, 09:56 WIB` (`19h`)
+- **Angka Interaksi**: `9` likes | `5` replies | `0` reposts (`658 views`)
+- **Teks Postingan Verbatim**:
+  > Terpantau desember ini IDP dan british council belum ada promo tes IELTS padahal lagi high demand baik General Training buat WHV maupun IELTS Academic buat persiapan LPDP 2027 yang biasanya udah mulai pada nyicil cari LoA dari akhir tahun
+- **Balasan Penting**: `@sirkhalifatullah` (`Dec 2, 12:55 WIB`), `@tetraetil.lead` (`Dec 2, 16:53 WIB`, menyebut IALF jadwal terbatas), `@lexica_id` (`Dec 2, 21:49 WIB`, menyebut IALF hanya Jakarta & Bali), `@gerald_tann` (`Dec 2, 18:27 WIB`, menyebut alternatif LanguageCert Rp3,1 jt), `@forayaaang` (`Dec 2, 23:45 WIB`).
+
+---
+
+### Post 25 — Konfirmasi Prosedur Booking & Bayar Penuh di British Council UNDIP (Semarang)
+- **URL Postingan**: `https://www.threads.com/@makarimaa/post/DgcO2r5k50B` (membalas `@mikyutte/post/DgcG_yuH-FS`)
+- **Handle/Username Penulis**: `@makarimaa`
+- **Tanggal Posting**: `Dec 2, 2026, 16:27 WIB` (`13h`)
+- **Angka Interaksi**: `1` like
+- **Teks Balasan Verbatim**:
+  > Iya kak. Harus booking dulu dan bayar full di awal. Ada tertera tanggal yg sudah penuh dan yg masih available kak. Aku dulu di undip, by British council
